@@ -1,8 +1,8 @@
 {
-  "version": "2.17.94",
+  "version": "2.17.95",
   "publie_le": "2026-12-03",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.94/telios-2.17.94.tar.gz",
-  "sha256": "ac5a57fdbc7430660e736b32963e86987f6dfe7fdcf2a81c2ef83ee8ba34cda9",
-  "notes": "Sur la console TELIOS, plus besoin de clavier : un clavier AZERTY s'affiche à l'écran dès que vous touchez un champ, et s'efface de lui-même quand vous branchez le vôtre.",
-  "signature": "4d2dc5bad43dd29b08028aa283bc62917958566e10252dc425db9d6717db2f838e5f0d7524958a9bd0205098a4b6d001c0068f8494b489d62c5c072d449c4e09"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.95/telios-2.17.95.tar.gz",
+  "sha256": "3a2dd4461a638f0e2672ac7030ab9e5ec549bce08bd94c780cd21b3ed05ed2f9",
+  "notes": "Sur la console TELIOS, le niveau de batterie s'affiche désormais en haut de l'écran, avec une jauge qui change de couleur quand il faut penser à la recharger.",
+  "signature": "46c6d24c3175e02ac122c15e278c37360bc4d1c26b64a6b4769f94de72d357ccefddae64bfea9ed840dc2c90cded43a08269ce3558b553ddbf8cac0fb08c5b0a"
 }
