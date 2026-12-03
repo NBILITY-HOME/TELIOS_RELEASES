@@ -1,8 +1,8 @@
 {
-  "version": "2.17.92",
-  "publie_le": "2026-11-06",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.92/telios-2.17.92.tar.gz",
-  "sha256": "27c423b44cff1fbb9836d1e7025f1873a072a9e3895298aea53148b2eccac4ce",
-  "notes": "Nouvel onglet Aide : la présentation de TELIOS, les bons réflexes et les commandes pour préparer un téléphone, réunis au même endroit et accessibles à tous.",
-  "signature": "1a42f8ed2fd1c9d828bb26ce5ab584a7fac3342ed3da3d262ffc605648897f8f97eb8e23d6b5062a670945b030b9c0996f354e72022cc92d850276037fe13101"
+  "version": "2.17.93",
+  "publie_le": "2026-12-03",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.93/telios-2.17.93.tar.gz",
+  "sha256": "63fe43a0c1101f67f0f00a7f6667753727ef889c4d1d1e5eac8f43f5a491f988",
+  "notes": "Sur la console TELIOS, l'application s'ouvre désormais en plein écran avec tous ses onglets à portée de doigt : on passe de l'analyse à la purge ou aux réglages d'un simple toucher.",
+  "signature": "01aa532f3f340588e8870250e51c1dd35210e471d89d77eeb5237b010759a434e483f7c74dafa44020d59ae22f5426ddbd7d1e44eedb5fa86a38717ea057470d"
 }
