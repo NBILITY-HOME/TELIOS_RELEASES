@@ -1,8 +1,8 @@
 {
-  "version": "2.17.95",
-  "publie_le": "2026-12-03",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.95/telios-2.17.95.tar.gz",
-  "sha256": "3a2dd4461a638f0e2672ac7030ab9e5ec549bce08bd94c780cd21b3ed05ed2f9",
-  "notes": "Sur la console TELIOS, le niveau de batterie s'affiche désormais en haut de l'écran, avec une jauge qui change de couleur quand il faut penser à la recharger.",
-  "signature": "46c6d24c3175e02ac122c15e278c37360bc4d1c26b64a6b4769f94de72d357ccefddae64bfea9ed840dc2c90cded43a08269ce3558b553ddbf8cac0fb08c5b0a"
+  "version": "2.17.96",
+  "publie_le": "2026-12-04",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.96/telios-2.17.96.tar.gz",
+  "sha256": "a77788bd628641bd216aacb22ec5bdbd02543e00c5a1269d083769cf9b84737e",
+  "notes": "Sur la console TELIOS, réglez le réseau sans quitter l'application : câble ou Wi-Fi, adresse automatique ou fixe, proxy, avec un état de connexion vérifié en direct.",
+  "signature": "75c0ece11e4740ca3a3757f9f309c6f589cffeb31f5f3c028ab4c8c924c639da5ca0bd70b55b4487a04c86dc109e26a39fde06fb9b83f6032a56d88dbea99c0c"
 }
