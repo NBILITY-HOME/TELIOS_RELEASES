@@ -1,8 +1,8 @@
 {
-  "version": "2.17.93",
+  "version": "2.17.94",
   "publie_le": "2026-12-03",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.93/telios-2.17.93.tar.gz",
-  "sha256": "63fe43a0c1101f67f0f00a7f6667753727ef889c4d1d1e5eac8f43f5a491f988",
-  "notes": "Sur la console TELIOS, l'application s'ouvre désormais en plein écran avec tous ses onglets à portée de doigt : on passe de l'analyse à la purge ou aux réglages d'un simple toucher.",
-  "signature": "01aa532f3f340588e8870250e51c1dd35210e471d89d77eeb5237b010759a434e483f7c74dafa44020d59ae22f5426ddbd7d1e44eedb5fa86a38717ea057470d"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.94/telios-2.17.94.tar.gz",
+  "sha256": "ac5a57fdbc7430660e736b32963e86987f6dfe7fdcf2a81c2ef83ee8ba34cda9",
+  "notes": "Sur la console TELIOS, plus besoin de clavier : un clavier AZERTY s'affiche à l'écran dès que vous touchez un champ, et s'efface de lui-même quand vous branchez le vôtre.",
+  "signature": "4d2dc5bad43dd29b08028aa283bc62917958566e10252dc425db9d6717db2f838e5f0d7524958a9bd0205098a4b6d001c0068f8494b489d62c5c072d449c4e09"
 }
