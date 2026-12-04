@@ -1,8 +1,8 @@
 {
-  "version": "2.17.96",
+  "version": "2.17.97",
   "publie_le": "2026-12-04",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.96/telios-2.17.96.tar.gz",
-  "sha256": "a77788bd628641bd216aacb22ec5bdbd02543e00c5a1269d083769cf9b84737e",
-  "notes": "Sur la console TELIOS, réglez le réseau sans quitter l'application : câble ou Wi-Fi, adresse automatique ou fixe, proxy, avec un état de connexion vérifié en direct.",
-  "signature": "75c0ece11e4740ca3a3757f9f309c6f589cffeb31f5f3c028ab4c8c924c639da5ca0bd70b55b4487a04c86dc109e26a39fde06fb9b83f6032a56d88dbea99c0c"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.97/telios-2.17.97.tar.gz",
+  "sha256": "66a0dccfef26eba0d940e6ea8dbc767644aefd6a0dee6affc29e49c6e76c78a4",
+  "notes": "La console TELIOS reste en plein écran quoi qu'il arrive, et son clavier s'adapte au champ : pavé numérique pour les adresses et les ports, message clair quand un clavier USB est branché.",
+  "signature": "6a2e1b73a48a33b4b750092f85f3c37faa99bc9ad5c14e4e749d9a229fb84de60324e91f115a35a649c254be2044dbbe4eb8aa117d5e70c1cd22c266936f0e07"
 }
