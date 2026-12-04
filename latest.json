@@ -1,8 +1,8 @@
 {
-  "version": "2.17.98",
+  "version": "2.17.99",
   "publie_le": "2026-12-04",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.98/telios-2.17.98.tar.gz",
-  "sha256": "dd046cc5fab3544788b52345a41096554d84ae02235e735ebd433d28640d3931",
-  "notes": "Sur la console TELIOS, l'application occupe toujours tout l'écran : plus de fenêtre réduite au détour d'un geste.",
-  "signature": "fed93e23f56ea078a4d6d9af66f1ace1b3f38cb25d317fbc881c76e9a974692d4f06929e090fecc4968ba5d8fcd30785c89d88a8c90726fc9fb58330d7b91d01"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.99/telios-2.17.99.tar.gz",
+  "sha256": "4700ba5505c4e1504c85cff871546a459da5c3d10a24bd118d310b0609cf2642",
+  "notes": "Votre console TELIOS s'entretient désormais d'elle-même : mises à jour du système planifiées ou lancées d'un geste, suivies à l'écran, et jamais au milieu d'une intervention.",
+  "signature": "7625fd0c2b3c2b9d92d8e90621bdd4b571618fa5bfeafec38bbd523ff4406faf5328221a1f964f19414ff073032f6f2998b3837f7d355ae3a6fa00f2eb362601"
 }
