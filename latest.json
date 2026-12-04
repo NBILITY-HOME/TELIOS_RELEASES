@@ -1,8 +1,8 @@
 {
-  "version": "2.17.97",
+  "version": "2.17.98",
   "publie_le": "2026-12-04",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.97/telios-2.17.97.tar.gz",
-  "sha256": "66a0dccfef26eba0d940e6ea8dbc767644aefd6a0dee6affc29e49c6e76c78a4",
-  "notes": "La console TELIOS reste en plein écran quoi qu'il arrive, et son clavier s'adapte au champ : pavé numérique pour les adresses et les ports, message clair quand un clavier USB est branché.",
-  "signature": "6a2e1b73a48a33b4b750092f85f3c37faa99bc9ad5c14e4e749d9a229fb84de60324e91f115a35a649c254be2044dbbe4eb8aa117d5e70c1cd22c266936f0e07"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.98/telios-2.17.98.tar.gz",
+  "sha256": "dd046cc5fab3544788b52345a41096554d84ae02235e735ebd433d28640d3931",
+  "notes": "Sur la console TELIOS, l'application occupe toujours tout l'écran : plus de fenêtre réduite au détour d'un geste.",
+  "signature": "fed93e23f56ea078a4d6d9af66f1ace1b3f38cb25d317fbc881c76e9a974692d4f06929e090fecc4968ba5d8fcd30785c89d88a8c90726fc9fb58330d7b91d01"
 }
