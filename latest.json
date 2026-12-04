@@ -1,8 +1,8 @@
 {
-  "version": "2.17.99",
+  "version": "2.18.0",
   "publie_le": "2026-12-04",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.17.99/telios-2.17.99.tar.gz",
-  "sha256": "4700ba5505c4e1504c85cff871546a459da5c3d10a24bd118d310b0609cf2642",
-  "notes": "Votre console TELIOS s'entretient désormais d'elle-même : mises à jour du système planifiées ou lancées d'un geste, suivies à l'écran, et jamais au milieu d'une intervention.",
-  "signature": "7625fd0c2b3c2b9d92d8e90621bdd4b571618fa5bfeafec38bbd523ff4406faf5328221a1f964f19414ff073032f6f2998b3837f7d355ae3a6fa00f2eb362601"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.0/telios-2.18.0.tar.gz",
+  "sha256": "efa94279fbf0a50ca3b252526bca8ffff9060e91fe1c4ce0c1cc563d82d56e3e",
+  "notes": "TELIOS se met désormais à jour en toute sûreté sur la console, et vos attestations partent sur une clé USB en un geste, copiées puis vérifiées.",
+  "signature": "a5617f39cff30ad8a5af755bb6f40d4ae665d3b00c3c72bb27e692c69fd128f74f0471428eb896d1d8a8b9ee4c62791ecd6bf3a89850c09a2a57f63fb7d4e605"
 }
