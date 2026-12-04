@@ -1,8 +1,8 @@
 {
-  "version": "2.18.0",
+  "version": "2.18.1",
   "publie_le": "2026-12-04",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.0/telios-2.18.0.tar.gz",
-  "sha256": "efa94279fbf0a50ca3b252526bca8ffff9060e91fe1c4ce0c1cc563d82d56e3e",
-  "notes": "TELIOS se met désormais à jour en toute sûreté sur la console, et vos attestations partent sur une clé USB en un geste, copiées puis vérifiées.",
-  "signature": "a5617f39cff30ad8a5af755bb6f40d4ae665d3b00c3c72bb27e692c69fd128f74f0471428eb896d1d8a8b9ee4c62791ecd6bf3a89850c09a2a57f63fb7d4e605"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.1/telios-2.18.1.tar.gz",
+  "sha256": "57a722aeea73c49d88a165332bef3f0ef77c302062018f8d56063c82a49c8c9e",
+  "notes": "Sur la console, chaque rapport que vous consultez peut partir sur une clé USB d'un geste, copié puis vérifié.",
+  "signature": "480dfa83329d25f3eeaa344782ad407d5a85d7049b21a14b77741c58442564ef8ffff1b6bae46d69a83eed66f3ce853c300c7617819ab7cf0e034f110f47ef0d"
 }
