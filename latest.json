@@ -1,8 +1,8 @@
 {
-  "version": "2.18.7",
-  "publie_le": "2026-12-05",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.7/telios-2.18.7.tar.gz",
-  "sha256": "cb1c9f3d26b55aecc13eb12177ae8ddfa38e32ca74388f36500b56f923510cc2",
-  "notes": "Sur la console, le menu des Réglages gagne en sobriété : des icônes calmes, et toute l'animation réservée à la page Réseau.",
-  "signature": "f0066380e7fe040b532663bb7ff95cb1fab36fb4d8ff58e2eeef2c9495bc08cdf6aa44da968c359f55c4020acf69bfda7733fb461f621fb3003783a359c32808"
+  "version": "2.18.8",
+  "publie_le": "2026-12-06",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.8/telios-2.18.8.tar.gz",
+  "sha256": "ca484498b1357dbe3b14e2736cf29d0afb56cef7457d02ec6d39397b62a4c8fa",
+  "notes": "Vos postes continuent de travailler même sans Internet : un porte-monnaie de tokens prend le relais, et chaque rapport reçoit son numéro au retour en ligne.",
+  "signature": "39cb14af2591b87f6e68e15828880c57faf1c1fc026dc4ab5ca9f88bcaf0384efa8ed179903ec6fe4dece056e711190ada80b3ba4ae743aee3fcd46129e0eb04"
 }
