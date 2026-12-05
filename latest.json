@@ -1,8 +1,8 @@
 {
-  "version": "2.18.5",
+  "version": "2.18.6",
   "publie_le": "2026-12-05",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.5/telios-2.18.5.tar.gz",
-  "sha256": "ca6830a891d6684625dbb008d8fad84a9fc4118e791266080730dfebdd213137",
-  "notes": "Sur la console, un redémarrage qui doit attendre la fin d'une opération du système vous le dit clairement.",
-  "signature": "2f58985b6fba187d43820fc36c7f955a7ec45dd97d06be4c3556f3357efd092f2073ae3e64be45c3db8f3758ab3ee04bc3332ddcfb9f43719331c3790f424b05"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.6/telios-2.18.6.tar.gz",
+  "sha256": "39703c9b822d313578300f1eb0701020598ed173a2d21593052bca93c22aad22",
+  "notes": "Sur la console, branchez un câble réseau : l'adresse s'affiche aussitôt, sans redémarrer. Et les icônes s'animent comme sur le poste de travail.",
+  "signature": "c83b77ecd4f873c6ec4bbcdd718c00e944eac448bbb62f57010b48b012c967645687be1eb84937eec000ebb82ab3f66c2e2976c23242bdb8a9d1aa098b6db507"
 }
