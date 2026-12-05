@@ -1,8 +1,8 @@
 {
-  "version": "2.18.1",
-  "publie_le": "2026-12-04",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.1/telios-2.18.1.tar.gz",
-  "sha256": "57a722aeea73c49d88a165332bef3f0ef77c302062018f8d56063c82a49c8c9e",
-  "notes": "Sur la console, chaque rapport que vous consultez peut partir sur une clé USB d'un geste, copié puis vérifié.",
-  "signature": "480dfa83329d25f3eeaa344782ad407d5a85d7049b21a14b77741c58442564ef8ffff1b6bae46d69a83eed66f3ce853c300c7617819ab7cf0e034f110f47ef0d"
+  "version": "2.18.2",
+  "publie_le": "2026-12-05",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.2/telios-2.18.2.tar.gz",
+  "sha256": "c4bd2a2d15632632e6851c171bf0b402132b1613c828d2c5670e0e697b68cd13",
+  "notes": "Sur la console, les boutons d'action retrouvent leur orange : l'essentiel se repère au premier coup d'œil.",
+  "signature": "7ee194223db15b764ade0cfe7fbbb69a118b82b77555f2cfe0aec2a587522aab7216b85d92b7c8af347b346c7f91d3576f226e406f9fd43cf17ef7b5d5901f03"
 }
