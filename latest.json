@@ -1,8 +1,8 @@
 {
-  "version": "2.18.4",
+  "version": "2.18.5",
   "publie_le": "2026-12-05",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.4/telios-2.18.4.tar.gz",
-  "sha256": "03b217849bed23d6a03ab88384f490d8a1623e1cfaa6550632d825cfb8e02ea1",
-  "notes": "Sur la console, redémarrez TELIOS ou éteignez le mini-PC d'un simple glissement du doigt, en toute sécurité.",
-  "signature": "40018ff4b2919b49622bbb8f1d98f88df8696216ac6ebfb56747c626e29254d4979cb0c11ee537d086c97cce698db6d12487052a2af9d3538576200311513c02"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.5/telios-2.18.5.tar.gz",
+  "sha256": "ca6830a891d6684625dbb008d8fad84a9fc4118e791266080730dfebdd213137",
+  "notes": "Sur la console, un redémarrage qui doit attendre la fin d'une opération du système vous le dit clairement.",
+  "signature": "2f58985b6fba187d43820fc36c7f955a7ec45dd97d06be4c3556f3357efd092f2073ae3e64be45c3db8f3758ab3ee04bc3332ddcfb9f43719331c3790f424b05"
 }
