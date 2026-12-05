@@ -1,8 +1,8 @@
 {
-  "version": "2.18.3",
+  "version": "2.18.4",
   "publie_le": "2026-12-05",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.3/telios-2.18.3.tar.gz",
-  "sha256": "ab190aa074dbe06bde0ab6e40bdf82b76a90a5101a01b59f97ba7f2825d0f998",
-  "notes": "La page des mises à jour tient désormais en un seul écran sur la console, avec l'heure et la date toujours sous les yeux.",
-  "signature": "98d2cb52d835d32196e2a320b1830d3aba6cfcbf9c59fb434f3df6010d212a977f131a806f700d98479066df541b1c70c3a688a45a46f75cc752e6d003bda403"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.4/telios-2.18.4.tar.gz",
+  "sha256": "03b217849bed23d6a03ab88384f490d8a1623e1cfaa6550632d825cfb8e02ea1",
+  "notes": "Sur la console, redémarrez TELIOS ou éteignez le mini-PC d'un simple glissement du doigt, en toute sécurité.",
+  "signature": "40018ff4b2919b49622bbb8f1d98f88df8696216ac6ebfb56747c626e29254d4979cb0c11ee537d086c97cce698db6d12487052a2af9d3538576200311513c02"
 }
