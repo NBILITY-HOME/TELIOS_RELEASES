@@ -1,8 +1,8 @@
 {
-  "version": "2.18.6",
+  "version": "2.18.7",
   "publie_le": "2026-12-05",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.6/telios-2.18.6.tar.gz",
-  "sha256": "39703c9b822d313578300f1eb0701020598ed173a2d21593052bca93c22aad22",
-  "notes": "Sur la console, branchez un câble réseau : l'adresse s'affiche aussitôt, sans redémarrer. Et les icônes s'animent comme sur le poste de travail.",
-  "signature": "c83b77ecd4f873c6ec4bbcdd718c00e944eac448bbb62f57010b48b012c967645687be1eb84937eec000ebb82ab3f66c2e2976c23242bdb8a9d1aa098b6db507"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.7/telios-2.18.7.tar.gz",
+  "sha256": "cb1c9f3d26b55aecc13eb12177ae8ddfa38e32ca74388f36500b56f923510cc2",
+  "notes": "Sur la console, le menu des Réglages gagne en sobriété : des icônes calmes, et toute l'animation réservée à la page Réseau.",
+  "signature": "f0066380e7fe040b532663bb7ff95cb1fab36fb4d8ff58e2eeef2c9495bc08cdf6aa44da968c359f55c4020acf69bfda7733fb461f621fb3003783a359c32808"
 }
