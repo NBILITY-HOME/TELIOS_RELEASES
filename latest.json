@@ -1,8 +1,8 @@
 {
-  "version": "2.18.2",
+  "version": "2.18.3",
   "publie_le": "2026-12-05",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.2/telios-2.18.2.tar.gz",
-  "sha256": "c4bd2a2d15632632e6851c171bf0b402132b1613c828d2c5670e0e697b68cd13",
-  "notes": "Sur la console, les boutons d'action retrouvent leur orange : l'essentiel se repère au premier coup d'œil.",
-  "signature": "7ee194223db15b764ade0cfe7fbbb69a118b82b77555f2cfe0aec2a587522aab7216b85d92b7c8af347b346c7f91d3576f226e406f9fd43cf17ef7b5d5901f03"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.3/telios-2.18.3.tar.gz",
+  "sha256": "ab190aa074dbe06bde0ab6e40bdf82b76a90a5101a01b59f97ba7f2825d0f998",
+  "notes": "La page des mises à jour tient désormais en un seul écran sur la console, avec l'heure et la date toujours sous les yeux.",
+  "signature": "98d2cb52d835d32196e2a320b1830d3aba6cfcbf9c59fb434f3df6010d212a977f131a806f700d98479066df541b1c70c3a688a45a46f75cc752e6d003bda403"
 }
