@@ -1,8 +1,8 @@
 {
-  "version": "2.18.13",
+  "version": "2.18.14",
   "publie_le": "2026-12-06",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.13/telios-2.18.13.tar.gz",
-  "sha256": "03414c61a99755d0750814e7fae4e6ce9d3367afa35167b5456794a3357d9c0e",
-  "notes": "Sur la console TELIOS, l'enregistrement UAT tient désormais sur un seul écran : votre téléphone, l'enregistrement et le bilan en trois onglets clairs, pour créer vos scénarios d'un geste.",
-  "signature": "841ff07390afe2fc2747345d2bbd1f41e1d14660028c6a00743687ac0e11a615df57d76e8ac8032bffd802529760bfeaf661bcda400fd2d6d14e748cbeee0b0c"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.14/telios-2.18.14.tar.gz",
+  "sha256": "410b0c60f6475cff6e90b0711bb878d181028327d7cc4442ed2e931df19dd413",
+  "notes": "Sur la console TELIOS, Éditer Scénarios tient désormais tout entier sur l'écran : vos scénarios, leurs étapes et la bibliothèque d'actions en trois onglets clairs, chaque étape réglable d'un toucher.",
+  "signature": "1f3fc241ff3ceca4e40f3d5e5ebf10f680f496f8ee691052c98a77668bb73b0813451ae9c9b4eac5bc49d1e1328040a903b49a2b9ca2547ccb5576998c97c005"
 }
