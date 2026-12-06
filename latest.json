@@ -1,8 +1,8 @@
 {
-  "version": "2.18.8",
+  "version": "2.18.9",
   "publie_le": "2026-12-06",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.8/telios-2.18.8.tar.gz",
-  "sha256": "ca484498b1357dbe3b14e2736cf29d0afb56cef7457d02ec6d39397b62a4c8fa",
-  "notes": "Vos postes continuent de travailler même sans Internet : un porte-monnaie de tokens prend le relais, et chaque rapport reçoit son numéro au retour en ligne.",
-  "signature": "39cb14af2591b87f6e68e15828880c57faf1c1fc026dc4ab5ca9f88bcaf0384efa8ed179903ec6fe4dece056e711190ada80b3ba4ae743aee3fcd46129e0eb04"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.9/telios-2.18.9.tar.gz",
+  "sha256": "6e321d1adf37230a032e2627c43d032844444a0185c5c6736e20b37483623ce0",
+  "notes": "Votre console TELIOS s'active désormais en un geste : saisissez la clé de licence, et c'est prêt.",
+  "signature": "e72d735c7fdc4c2bda9e2f1aa8aa9956cd93088ee219fe4e8a1cff4d43e57617231f20639ec3679e1cb5efb9eecab1f08ae6ad267332953f88d01f59e4284d0e"
 }
