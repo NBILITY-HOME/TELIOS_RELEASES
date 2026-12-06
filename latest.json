@@ -1,8 +1,8 @@
 {
-  "version": "2.18.18",
+  "version": "2.18.19",
   "publie_le": "2026-12-06",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.18/telios-2.18.18.tar.gz",
-  "sha256": "63b2f063a31c148d3d4296f99db0109486b9b042a1c9e3c954838cb9fd6a0000",
-  "notes": "L'effacement sécurisé passe aussi en trois étapes claires sur PC : un téléphone animé montre l'espace libre se recouvrir en direct, chaque étape se coche une fois vérifiée, et l'attestation se scelle d'un coup de tampon.",
-  "signature": "dbfa267ca924ad013facfb2f0462a4c0b3b9fe6f40c7fa83a8c59670093a1a6441cf78c84a319f76e69723383b6ec32cc8f468360b0a37c3f6570b9708342402"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.19/telios-2.18.19.tar.gz",
+  "sha256": "53cf565c80af3f451bf5e0256a0f472e7750c0e045dbcdf93dc2d5fd63039bd4",
+  "notes": "La page d'accueil devient un tableau de bord vivant : six tuiles animées mènent droit à chaque outil, l'autorisation RGPD se copie sur clé USB, et l'onglet Ce poste montre d'un coup d'œil ce qui est prêt.",
+  "signature": "78dcd34fc251389f03ba723cf1f6fed060365db31382cdcce180494d8849e6c4bbdc5d378a00d0ad13786d2e641d22b6552a7b8760764d5678ddc9269408e80b"
 }
