@@ -1,8 +1,8 @@
 {
-  "version": "2.18.11",
+  "version": "2.18.12",
   "publie_le": "2026-12-06",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.11/telios-2.18.11.tar.gz",
-  "sha256": "9dd60ef7bdee198560541cfca37de98071599a13271fc6d955135f4f4227cae0",
-  "notes": "Sur la console TELIOS, la fiche de votre entreprise et de votre contact s'affiche désormais en entier, comme sur votre PC.",
-  "signature": "51b76abe5d76dc914ad30e817afd481ff2a8b9f455558b62331d2431f1aac5cc6a2da34dccbb7064a8661414d181f9f28fa9d13fb37f57e65c389dec30163a00"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.12/telios-2.18.12.tar.gz",
+  "sha256": "45e220ff18ec469dea2ad730882d2dcb2dcc54effbbfc349ea951709ec4ae35e",
+  "notes": "Sur la console TELIOS, la validation UAT tient désormais sur un seul écran : préparez, rejouez et lisez le verdict en trois onglets clairs, avec la capture de l'écran du téléphone à portée de doigt.",
+  "signature": "83b98ba889fd6c7984c95a72abd63a0d116293bf8bff0625fb63ec01cef728922941968f64c84386381eadece1cc462160507e7e167636d525c3b7528a348c0d"
 }
