@@ -1,8 +1,8 @@
 {
-  "version": "2.18.14",
+  "version": "2.18.15",
   "publie_le": "2026-12-06",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.14/telios-2.18.14.tar.gz",
-  "sha256": "410b0c60f6475cff6e90b0711bb878d181028327d7cc4442ed2e931df19dd413",
-  "notes": "Sur la console TELIOS, Éditer Scénarios tient désormais tout entier sur l'écran : vos scénarios, leurs étapes et la bibliothèque d'actions en trois onglets clairs, chaque étape réglable d'un toucher.",
-  "signature": "1f3fc241ff3ceca4e40f3d5e5ebf10f680f496f8ee691052c98a77668bb73b0813451ae9c9b4eac5bc49d1e1328040a903b49a2b9ca2547ccb5576998c97c005"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.15/telios-2.18.15.tar.gz",
+  "sha256": "d9d5818bdcad03b080297e085f6dd1b5cb643222c9539dcab2367c82b37b5255",
+  "notes": "Validation et enregistrement UAT font peau neuve sur PC : tout se lit d'un coup d'œil, en colonnes claires, avec des icônes animées et un anneau de rejeu encore plus vivant.",
+  "signature": "6c581eda4a7769f5b9b518bbed9386e35c1665372d886b764244bbc321dcee87aa7b6167ba54ed0aadf69e76e5c7f67f04757b7bd7e6a50cbc172b41f108cb05"
 }
