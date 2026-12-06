@@ -1,8 +1,8 @@
 {
-  "version": "2.18.9",
+  "version": "2.18.10",
   "publie_le": "2026-12-06",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.9/telios-2.18.9.tar.gz",
-  "sha256": "6e321d1adf37230a032e2627c43d032844444a0185c5c6736e20b37483623ce0",
-  "notes": "Votre console TELIOS s'active désormais en un geste : saisissez la clé de licence, et c'est prêt.",
-  "signature": "e72d735c7fdc4c2bda9e2f1aa8aa9956cd93088ee219fe4e8a1cff4d43e57617231f20639ec3679e1cb5efb9eecab1f08ae6ad267332953f88d01f59e4284d0e"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.10/telios-2.18.10.tar.gz",
+  "sha256": "5469820bbb5731b00766855e702bc466097542b2e4c6c47db6b524d500d05f6c",
+  "notes": "Sur la console TELIOS, la page Licence affiche désormais d'un coup d'œil votre entreprise, vos tokens et votre porte-monnaie hors ligne.",
+  "signature": "a05f7663a55fc812003b3beca2d01ddbb8f8a95eb7af0a070a381a2b7d548ecaa2372846463da8180f1c557ee3aef9fa89b81978aede79aa1a8a89f75c46970e"
 }
