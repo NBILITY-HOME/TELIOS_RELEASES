@@ -1,8 +1,8 @@
 {
-  "version": "2.18.17",
+  "version": "2.18.18",
   "publie_le": "2026-12-06",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.17/telios-2.18.17.tar.gz",
-  "sha256": "ce49d139d00b0eaaaca1b507212ca3e525e4f6bd47402ab9ef93cec103f96815",
-  "notes": "Sur la console TELIOS, l'effacement sécurisé tient sur un seul écran : trois étapes claires, un téléphone animé qui montre l'espace libre se recouvrir en direct, et une attestation scellée d'un coup de tampon.",
-  "signature": "e17c5f495f227cb47b497742cdbd3e5dd23f4ff2a7d21e9be98aca93e72816ae49bc1fbed84b448c40351ac7056da157b6d06bee8b9a17c225243224c6411f0d"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.18/telios-2.18.18.tar.gz",
+  "sha256": "63b2f063a31c148d3d4296f99db0109486b9b042a1c9e3c954838cb9fd6a0000",
+  "notes": "L'effacement sécurisé passe aussi en trois étapes claires sur PC : un téléphone animé montre l'espace libre se recouvrir en direct, chaque étape se coche une fois vérifiée, et l'attestation se scelle d'un coup de tampon.",
+  "signature": "dbfa267ca924ad013facfb2f0462a4c0b3b9fe6f40c7fa83a8c59670093a1a6441cf78c84a319f76e69723383b6ec32cc8f468360b0a37c3f6570b9708342402"
 }
