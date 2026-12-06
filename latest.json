@@ -1,8 +1,8 @@
 {
-  "version": "2.18.12",
+  "version": "2.18.13",
   "publie_le": "2026-12-06",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.12/telios-2.18.12.tar.gz",
-  "sha256": "45e220ff18ec469dea2ad730882d2dcb2dcc54effbbfc349ea951709ec4ae35e",
-  "notes": "Sur la console TELIOS, la validation UAT tient désormais sur un seul écran : préparez, rejouez et lisez le verdict en trois onglets clairs, avec la capture de l'écran du téléphone à portée de doigt.",
-  "signature": "83b98ba889fd6c7984c95a72abd63a0d116293bf8bff0625fb63ec01cef728922941968f64c84386381eadece1cc462160507e7e167636d525c3b7528a348c0d"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.13/telios-2.18.13.tar.gz",
+  "sha256": "03414c61a99755d0750814e7fae4e6ce9d3367afa35167b5456794a3357d9c0e",
+  "notes": "Sur la console TELIOS, l'enregistrement UAT tient désormais sur un seul écran : votre téléphone, l'enregistrement et le bilan en trois onglets clairs, pour créer vos scénarios d'un geste.",
+  "signature": "841ff07390afe2fc2747345d2bbd1f41e1d14660028c6a00743687ac0e11a615df57d76e8ac8032bffd802529760bfeaf661bcda400fd2d6d14e748cbeee0b0c"
 }
