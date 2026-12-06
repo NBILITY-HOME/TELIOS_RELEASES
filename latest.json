@@ -1,8 +1,8 @@
 {
-  "version": "2.18.10",
+  "version": "2.18.11",
   "publie_le": "2026-12-06",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.10/telios-2.18.10.tar.gz",
-  "sha256": "5469820bbb5731b00766855e702bc466097542b2e4c6c47db6b524d500d05f6c",
-  "notes": "Sur la console TELIOS, la page Licence affiche désormais d'un coup d'œil votre entreprise, vos tokens et votre porte-monnaie hors ligne.",
-  "signature": "a05f7663a55fc812003b3beca2d01ddbb8f8a95eb7af0a070a381a2b7d548ecaa2372846463da8180f1c557ee3aef9fa89b81978aede79aa1a8a89f75c46970e"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.11/telios-2.18.11.tar.gz",
+  "sha256": "9dd60ef7bdee198560541cfca37de98071599a13271fc6d955135f4f4227cae0",
+  "notes": "Sur la console TELIOS, la fiche de votre entreprise et de votre contact s'affiche désormais en entier, comme sur votre PC.",
+  "signature": "51b76abe5d76dc914ad30e817afd481ff2a8b9f455558b62331d2431f1aac5cc6a2da34dccbb7064a8661414d181f9f28fa9d13fb37f57e65c389dec30163a00"
 }
