@@ -1,8 +1,8 @@
 {
-  "version": "2.18.27",
+  "version": "2.18.28",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.27/telios-2.18.27.tar.gz",
-  "sha256": "53af18d5faae1ef5ff72c55cc466f3eded26229b222172cadb65072a442552fa",
-  "notes": "Une page d'accueil repensée, plus claire et plus aérée : les quatre étapes de TELIOS, de l'analyse à l'effacement prouvé, se lisent d'un coup d'œil.",
-  "signature": "bcc55b56c2e709c2abb7dc8c7e28710886a53e00bfcc8abb3ca5b3a661cd2ebbb419c5ac1ce8d779cd1744f3a00d204bfeae4c69fdd3984fd48c190533317002"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.28/telios-2.18.28.tar.gz",
+  "sha256": "ea0f7cc9f5af76d550b617b02cbed17f4428aa6eb1d9eb82637b941f3cb644e9",
+  "notes": "Fermer un rapport PDF vous ramène directement à votre travail, sans étape de plus. Et l'attestation d'effacement se copie sur clé USB d'un geste, juste à côté de son cachet.",
+  "signature": "dc166b01b1c99bee740a996f9cc109c1474b2a09b84ad351363aec462a3badb32efedb38681cc60ac8d6cc288cf2558e9aa7867c99619d7240efd1bb48b1c80f"
 }
