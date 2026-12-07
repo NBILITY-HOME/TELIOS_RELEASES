@@ -1,8 +1,8 @@
 {
-  "version": "2.18.30",
+  "version": "2.18.31",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.30/telios-2.18.30.tar.gz",
-  "sha256": "c7ad23e215934086f5d6789b129b3ce9025519430938b1f070d0037ff2e9b9cd",
-  "notes": "Sur la console, le guide d'installation s'ouvre maintenant d'un simple geste, directement à l'écran, prêt à être consulté ou copié sur une clé USB.",
-  "signature": "8d247f0f91856457936521a3f613a7f8a5daf56808efe81daee6667a1fd2fa735cc53d608dbcaae78ea09dbf33e44ba030584e78eaca3b4750c818dd69827f0f"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.31/telios-2.18.31.tar.gz",
+  "sha256": "a8fcb1bd434502faa1a5cbde7243e9712ef8863aceeff7f2229edea8fa805cb2",
+  "notes": "Sur la console, la clé USB a désormais son propre onglet : emportez vos attestations et rapports en un geste, importez vos fichiers, et retirez la clé en toute sécurité.",
+  "signature": "f3e8301e6162e573b5606d9b473e22c0f90ded542e77dcc242310ad9bafdfa64c806d733d78336769994b9a369c4d8dae5aed35f84acd5dcebd56bac2c337500"
 }
