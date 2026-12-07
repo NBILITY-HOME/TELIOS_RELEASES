@@ -1,8 +1,8 @@
 {
-  "version": "2.18.31",
+  "version": "2.18.32",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.31/telios-2.18.31.tar.gz",
-  "sha256": "a8fcb1bd434502faa1a5cbde7243e9712ef8863aceeff7f2229edea8fa805cb2",
-  "notes": "Sur la console, la clé USB a désormais son propre onglet : emportez vos attestations et rapports en un geste, importez vos fichiers, et retirez la clé en toute sécurité.",
-  "signature": "f3e8301e6162e573b5606d9b473e22c0f90ded542e77dcc242310ad9bafdfa64c806d733d78336769994b9a369c4d8dae5aed35f84acd5dcebd56bac2c337500"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.32/telios-2.18.32.tar.gz",
+  "sha256": "96ffb0908a3dc2fcc6a886c4f984e65498a5f6546add7cb550d04b0b8307691a",
+  "notes": "Sur la console, l'onglet Clé USB montre désormais votre TELIOS tel qu'il est vraiment, pour brancher et retirer la clé sans hésiter.",
+  "signature": "7c5fdb6f19b4e0cae69a78d054a53ed428545fe23c026fe74c2ebc30a1a6af53693325c7236fd7936689997016f03087d8ca9753365c4f8f7ea995cec3704709"
 }
