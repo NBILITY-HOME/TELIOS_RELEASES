@@ -1,8 +1,8 @@
 {
-  "version": "2.18.36",
+  "version": "2.18.37",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.36/telios-2.18.36.tar.gz",
-  "sha256": "476e0d61bec141dfd74ef3983772837b8d77c408b7ee8cedfba744ffe2936fe5",
-  "notes": "Nouveau Coffre-fort dans les Réglages : créez, sauvegardez sur clé USB et restaurez en trois gestes la clé qui protège vos customisations, sur PC comme sur la console.",
-  "signature": "987108900e7caf6764b3170267677abdd240dbbb6ac0935e992ea46383bc7aac05062aabecee88b9894747365540b5ce7871abc27e10d1de515e5f78ef072108"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.37/telios-2.18.37.tar.gz",
+  "sha256": "ae01b48949e7304d28dc2de83358b55ff369c2da604156f5aed8f640cc60aa01",
+  "notes": "Le Coffre-fort reconnaît désormais vos clés USB enregistrées pour sauvegarder la clé maîtresse, et vous guide si une clé doit d'abord être enregistrée.",
+  "signature": "5534197349c60d49cd6c680056ef089abea6fa8413f11eb5bdb529626adf1279f9d8c600531b34553090ad4b412bbdc6bef15da9ac36970248936b4b2f0f6206"
 }
