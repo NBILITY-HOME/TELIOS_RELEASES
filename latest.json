@@ -1,8 +1,8 @@
 {
-  "version": "2.18.24",
+  "version": "2.18.25",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.24/telios-2.18.24.tar.gz",
-  "sha256": "f206e91609174a929186b605968f3862d2f8965eec85ebdd07df54fb3fd52d71",
-  "notes": "Sur la console, la page Licence tient désormais sur un seul écran, avec une horloge et quatre voyants qui montrent d'un coup d'œil que le poste est prêt à signer vos attestations.",
-  "signature": "75db69dac2540a32e7b72a0f2d9e3e1d8ddd1d77ab113fa37a9e18480ab00697d85eaee3bbff47455c86eb35a5304b429c3f290abb518a4507bb98f23b342609"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.25/telios-2.18.25.tar.gz",
+  "sha256": "6f5c9a0068c774e70898fdb89250d5cd7cf57aeededaebd685f36dcc0431b971",
+  "notes": "La page de présentation gagne en sobriété : des icônes fixes, dans une seule teinte cuivrée, pour une lecture plus calme et plus professionnelle.",
+  "signature": "c3d89aba47b5115e641027af8cc94929888e89ea359789d57c65cd1261c57e70887e6265cd334d2a2196feeb65208e4900ad75062aa682c9f3149efffae78604"
 }
