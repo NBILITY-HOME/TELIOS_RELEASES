@@ -1,8 +1,8 @@
 {
-  "version": "2.18.37",
-  "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.37/telios-2.18.37.tar.gz",
-  "sha256": "ae01b48949e7304d28dc2de83358b55ff369c2da604156f5aed8f640cc60aa01",
-  "notes": "Le Coffre-fort reconnaît désormais vos clés USB enregistrées pour sauvegarder la clé maîtresse, et vous guide si une clé doit d'abord être enregistrée.",
-  "signature": "5534197349c60d49cd6c680056ef089abea6fa8413f11eb5bdb529626adf1279f9d8c600531b34553090ad4b412bbdc6bef15da9ac36970248936b4b2f0f6206"
+  "version": "2.18.38",
+  "publie_le": "2026-12-08",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.38/telios-2.18.38.tar.gz",
+  "sha256": "ae200048c57b9143aea576bc7609fe2420027da79f4d55a6060e0e6c07dd3566",
+  "notes": "La page Mises à jour de la console reste entièrement visible quand une nouvelle version est annoncée : onglets et état du système toujours à l'écran.",
+  "signature": "0911e46b0c0224ca791a6f937abed0382249a5142237310ab2ec9f36c27a33e1b5366da0ecbb860af782a66c343223643e6d73c8ef3dcfb3edcab4bfab6f9107"
 }
