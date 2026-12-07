@@ -1,8 +1,8 @@
 {
-  "version": "2.18.23",
+  "version": "2.18.24",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.23/telios-2.18.23.tar.gz",
-  "sha256": "00c2e1393c651178ed7419e0d2b2487c57ad465c136563ae21aed9185b44fa06",
-  "notes": "Sur la console, l'analyse d'un smartphone se lit d'un coup d'œil : chaque application à portée de doigt, son risque expliqué, et l'audit copié sur votre clé USB en un geste.",
-  "signature": "7d462f363b3c34f9c6f402c062a3f5a91d81dd8b15d724b18fbb732c58c99c633bbff4abe01433b09945462515cbd57ccd922f60bba34d86618776301039210d"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.24/telios-2.18.24.tar.gz",
+  "sha256": "f206e91609174a929186b605968f3862d2f8965eec85ebdd07df54fb3fd52d71",
+  "notes": "Sur la console, la page Licence tient désormais sur un seul écran, avec une horloge et quatre voyants qui montrent d'un coup d'œil que le poste est prêt à signer vos attestations.",
+  "signature": "75db69dac2540a32e7b72a0f2d9e3e1d8ddd1d77ab113fa37a9e18480ab00697d85eaee3bbff47455c86eb35a5304b429c3f290abb518a4507bb98f23b342609"
 }
