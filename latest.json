@@ -1,8 +1,8 @@
 {
-  "version": "2.18.20",
-  "publie_le": "2026-12-06",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.20/telios-2.18.20.tar.gz",
-  "sha256": "fa49e8655c2ceaca49acf05b18e4ad2eab8555da8fcf180355550003c149867e",
-  "notes": "Avant d'intervenir devient un vrai guide : trois étapes claires, chacune avec son icône animée, reliées d'un fil lumineux, pour savoir d'un coup d'œil quoi faire avant de toucher un téléphone attribué.",
-  "signature": "eab227fe5f44d00a9eaa77359fa17880a7fe7623c377efad1e3672a49941af633cbb87b51af630369d826e1aeb464feec5fc23c99cdd87451e474c940584190e"
+  "version": "2.18.21",
+  "publie_le": "2026-12-07",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.21/telios-2.18.21.tar.gz",
+  "sha256": "14364dd856279cfa7eb73e947caf0813b62721b2401c657ed1827814e44295e7",
+  "notes": "La page Licence s'affiche désormais en entier sur la console, et sa présentation sur PC dit clairement ce que vous y trouvez.",
+  "signature": "b666fbc2cb0747eab5c4fabf13ade6de868c58da7cf60cda60801d19480f931c03b0cfdbe753bace9be35f622c9542793bef8ceb8a8b754468058035aba47a0d"
 }
