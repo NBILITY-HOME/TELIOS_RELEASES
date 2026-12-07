@@ -1,8 +1,8 @@
 {
-  "version": "2.18.32",
+  "version": "2.18.33",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.32/telios-2.18.32.tar.gz",
-  "sha256": "96ffb0908a3dc2fcc6a886c4f984e65498a5f6546add7cb550d04b0b8307691a",
-  "notes": "Sur la console, l'onglet Clé USB montre désormais votre TELIOS tel qu'il est vraiment, pour brancher et retirer la clé sans hésiter.",
-  "signature": "7c5fdb6f19b4e0cae69a78d054a53ed428545fe23c026fe74c2ebc30a1a6af53693325c7236fd7936689997016f03087d8ca9753365c4f8f7ea995cec3704709"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.33/telios-2.18.33.tar.gz",
+  "sha256": "4bd151091d7c9128bc4f86360a6a2158b37ef95f209bd619a98c0510e499a0e8",
+  "notes": "Sur la console, un téléphone branché n'est jamais confondu avec votre clé USB : TELIOS le reconnaît et vous le dit.",
+  "signature": "7b9ff8d5e79dab0c153864fb6d03b82a7ba077c7fb998e64e6fec9c7fa601de740fd2f480561f45556a886a352af5c4276ed24aa17260594c2db37a293986108"
 }
