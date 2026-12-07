@@ -1,8 +1,8 @@
 {
-  "version": "2.18.33",
+  "version": "2.18.34",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.33/telios-2.18.33.tar.gz",
-  "sha256": "4bd151091d7c9128bc4f86360a6a2158b37ef95f209bd619a98c0510e499a0e8",
-  "notes": "Sur la console, un téléphone branché n'est jamais confondu avec votre clé USB : TELIOS le reconnaît et vous le dit.",
-  "signature": "7b9ff8d5e79dab0c153864fb6d03b82a7ba077c7fb998e64e6fec9c7fa601de740fd2f480561f45556a886a352af5c4276ed24aa17260594c2db37a293986108"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.34/telios-2.18.34.tar.gz",
+  "sha256": "a1cfe6f0ea6d27de5ef26e50ca505d32aa00de89099c68bbdb040c74fa72b14d",
+  "notes": "Sur la console, vous pouvez désormais réserver la sortie des attestations aux seules clés USB de votre entreprise, enregistrées en un geste.",
+  "signature": "ff8eaa2d9c61b7b92d47065e82d39e4544633eb49bd6d68c72f6aa151bbecb32e30cd8e30788ca5291a11ea4f34c6c890cc2495b91e65ca1f89e76faaa2cd708"
 }
