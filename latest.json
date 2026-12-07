@@ -1,8 +1,8 @@
 {
-  "version": "2.18.34",
+  "version": "2.18.35",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.34/telios-2.18.34.tar.gz",
-  "sha256": "a1cfe6f0ea6d27de5ef26e50ca505d32aa00de89099c68bbdb040c74fa72b14d",
-  "notes": "Sur la console, vous pouvez désormais réserver la sortie des attestations aux seules clés USB de votre entreprise, enregistrées en un geste.",
-  "signature": "ff8eaa2d9c61b7b92d47065e82d39e4544633eb49bd6d68c72f6aa151bbecb32e30cd8e30788ca5291a11ea4f34c6c890cc2495b91e65ca1f89e76faaa2cd708"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.35/telios-2.18.35.tar.gz",
+  "sha256": "3cabd99221e3f9a5ae7a9fde3ee7ac1e701c1536de1edbbc63dc29e8ac1ccc4b",
+  "notes": "Réglages → Clés USB fait peau neuve : deux grandes cartes illustrées pour choisir quelles clés reçoivent vos documents, et le trousseau de l'entreprise en un coup d'œil.",
+  "signature": "c2f2912569399879d8ed4d25b1442f33c4ebe546898ff3743e4cfd7e426759169d11dccec1d59755822386b1cb567b1f1296d0997b3558be24404ac2d0159f03"
 }
