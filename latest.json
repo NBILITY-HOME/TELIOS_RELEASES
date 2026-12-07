@@ -1,8 +1,8 @@
 {
-  "version": "2.18.25",
+  "version": "2.18.26",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.25/telios-2.18.25.tar.gz",
-  "sha256": "6f5c9a0068c774e70898fdb89250d5cd7cf57aeededaebd685f36dcc0431b971",
-  "notes": "La page de présentation gagne en sobriété : des icônes fixes, dans une seule teinte cuivrée, pour une lecture plus calme et plus professionnelle.",
-  "signature": "c3d89aba47b5115e641027af8cc94929888e89ea359789d57c65cd1261c57e70887e6265cd334d2a2196feeb65208e4900ad75062aa682c9f3149efffae78604"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.26/telios-2.18.26.tar.gz",
+  "sha256": "085e02deb7bce694906d42c83b0ee262c2d4bcf484947774166619b969f7e252",
+  "notes": "Sur la console, chaque rapport PDF s'ouvre désormais au premier plan, et la copie sur clé USB vous attend dès sa fermeture. L'historique des analyses tient entièrement à l'écran, sans défilement.",
+  "signature": "16c4e083b07b68593d6f930ef2bd87cd9de21a55b8449f89aede0fda0014766b17a94d4701c53245b6700cbca4b4ac87866a31c96c6cd22035b879bf3fe76b09"
 }
