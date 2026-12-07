@@ -1,8 +1,8 @@
 {
-  "version": "2.18.35",
+  "version": "2.18.36",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.35/telios-2.18.35.tar.gz",
-  "sha256": "3cabd99221e3f9a5ae7a9fde3ee7ac1e701c1536de1edbbc63dc29e8ac1ccc4b",
-  "notes": "Réglages → Clés USB fait peau neuve : deux grandes cartes illustrées pour choisir quelles clés reçoivent vos documents, et le trousseau de l'entreprise en un coup d'œil.",
-  "signature": "c2f2912569399879d8ed4d25b1442f33c4ebe546898ff3743e4cfd7e426759169d11dccec1d59755822386b1cb567b1f1296d0997b3558be24404ac2d0159f03"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.36/telios-2.18.36.tar.gz",
+  "sha256": "476e0d61bec141dfd74ef3983772837b8d77c408b7ee8cedfba744ffe2936fe5",
+  "notes": "Nouveau Coffre-fort dans les Réglages : créez, sauvegardez sur clé USB et restaurez en trois gestes la clé qui protège vos customisations, sur PC comme sur la console.",
+  "signature": "987108900e7caf6764b3170267677abdd240dbbb6ac0935e992ea46383bc7aac05062aabecee88b9894747365540b5ce7871abc27e10d1de515e5f78ef072108"
 }
