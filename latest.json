@@ -1,8 +1,8 @@
 {
-  "version": "2.18.28",
+  "version": "2.18.29",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.28/telios-2.18.28.tar.gz",
-  "sha256": "ea0f7cc9f5af76d550b617b02cbed17f4428aa6eb1d9eb82637b941f3cb644e9",
-  "notes": "Fermer un rapport PDF vous ramène directement à votre travail, sans étape de plus. Et l'attestation d'effacement se copie sur clé USB d'un geste, juste à côté de son cachet.",
-  "signature": "dc166b01b1c99bee740a996f9cc109c1474b2a09b84ad351363aec462a3badb32efedb38681cc60ac8d6cc288cf2558e9aa7867c99619d7240efd1bb48b1c80f"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.29/telios-2.18.29.tar.gz",
+  "sha256": "3650ee2962d050dad80d3a95015ab88f4e3d09de760960dfa26fef87f55c1ca0",
+  "notes": "Sur la console, les Réglages vont à l'essentiel : les outils sont déjà intégrés au système, plus rien à installer de votre côté.",
+  "signature": "08c58949bbeb62a3bf0fea9e3130c1881ddda787e7f111015c728eb49656b75438a0861a8c3ac6d731d0622d904c4ceee1744d86b757f8616df1a0cc6d58400f"
 }
