@@ -1,8 +1,8 @@
 {
-  "version": "2.18.22",
+  "version": "2.18.23",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.22/telios-2.18.22.tar.gz",
-  "sha256": "8688503bfa4e9e3bc21f9f98c5f02bf176558029eeba7d533a3e45b3dd74d5ff",
-  "notes": "Analyser un APK sur la console devient limpide : la clé USB est lue d'un geste, et le verdict tient sur un écran, score, permissions et pisteurs illustrés, certificat en clair.",
-  "signature": "74866fcd93fbb465ca265526cf86dc472bb54d10beb80dac0015143ce2488ddb09e61a62436bd109629ad34f94c217208e8f668c62d72a93352c7924adb6bd0d"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.23/telios-2.18.23.tar.gz",
+  "sha256": "00c2e1393c651178ed7419e0d2b2487c57ad465c136563ae21aed9185b44fa06",
+  "notes": "Sur la console, l'analyse d'un smartphone se lit d'un coup d'œil : chaque application à portée de doigt, son risque expliqué, et l'audit copié sur votre clé USB en un geste.",
+  "signature": "7d462f363b3c34f9c6f402c062a3f5a91d81dd8b15d724b18fbb732c58c99c633bbff4abe01433b09945462515cbd57ccd922f60bba34d86618776301039210d"
 }
