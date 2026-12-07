@@ -1,8 +1,8 @@
 {
-  "version": "2.18.21",
+  "version": "2.18.22",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.21/telios-2.18.21.tar.gz",
-  "sha256": "14364dd856279cfa7eb73e947caf0813b62721b2401c657ed1827814e44295e7",
-  "notes": "La page Licence s'affiche désormais en entier sur la console, et sa présentation sur PC dit clairement ce que vous y trouvez.",
-  "signature": "b666fbc2cb0747eab5c4fabf13ade6de868c58da7cf60cda60801d19480f931c03b0cfdbe753bace9be35f622c9542793bef8ceb8a8b754468058035aba47a0d"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.22/telios-2.18.22.tar.gz",
+  "sha256": "8688503bfa4e9e3bc21f9f98c5f02bf176558029eeba7d533a3e45b3dd74d5ff",
+  "notes": "Analyser un APK sur la console devient limpide : la clé USB est lue d'un geste, et le verdict tient sur un écran, score, permissions et pisteurs illustrés, certificat en clair.",
+  "signature": "74866fcd93fbb465ca265526cf86dc472bb54d10beb80dac0015143ce2488ddb09e61a62436bd109629ad34f94c217208e8f668c62d72a93352c7924adb6bd0d"
 }
