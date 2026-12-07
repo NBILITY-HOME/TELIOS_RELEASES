@@ -1,8 +1,8 @@
 {
-  "version": "2.18.29",
+  "version": "2.18.30",
   "publie_le": "2026-12-07",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.29/telios-2.18.29.tar.gz",
-  "sha256": "3650ee2962d050dad80d3a95015ab88f4e3d09de760960dfa26fef87f55c1ca0",
-  "notes": "Sur la console, les Réglages vont à l'essentiel : les outils sont déjà intégrés au système, plus rien à installer de votre côté.",
-  "signature": "08c58949bbeb62a3bf0fea9e3130c1881ddda787e7f111015c728eb49656b75438a0861a8c3ac6d731d0622d904c4ceee1744d86b757f8616df1a0cc6d58400f"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.30/telios-2.18.30.tar.gz",
+  "sha256": "c7ad23e215934086f5d6789b129b3ce9025519430938b1f070d0037ff2e9b9cd",
+  "notes": "Sur la console, le guide d'installation s'ouvre maintenant d'un simple geste, directement à l'écran, prêt à être consulté ou copié sur une clé USB.",
+  "signature": "8d247f0f91856457936521a3f613a7f8a5daf56808efe81daee6667a1fd2fa735cc53d608dbcaae78ea09dbf33e44ba030584e78eaca3b4750c818dd69827f0f"
 }
