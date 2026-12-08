@@ -1,8 +1,8 @@
 {
-  "version": "2.18.46",
+  "version": "2.19.0",
   "publie_le": "2026-12-08",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.46/telios-2.18.46.tar.gz",
-  "sha256": "e4bd03582ddf6b069dad1449613de2a2ea95bc45bdf4fcb13527fb809e1c0b5a",
-  "notes": "Remettez une clé USB à neuf sans quitter la console : un formatage protégé par une double confirmation, puis relu avant d’être déclaré réussi.",
-  "signature": "1163e65d9b423418f2c0694b4b4b72a0fab70abf1ec0cadd71bf5003b14c2e17c875046002e3fc668abb7ec1dbdacd3b7b0f487e3ca5685b5eb6e2b609525004"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.19.0/telios-2.19.0.tar.gz",
+  "sha256": "c721fcdedcfba5530d72167a7f47e9797e12db29a1b184801af7c5fb4265f11b",
+  "notes": "Formater une clé USB devient aussi simple qu’un mot à recopier : le clavier à l’écran s’ouvre tout seul, déjà en majuscules.",
+  "signature": "9886615eee8940aa269f0f11c07684a2f43ed7fc80bc5924ee0990d551bed30d369ba4fc91386bf6ba8ddacc036510dd2854455fa70638bc20b4be0114a98309"
 }
