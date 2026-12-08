@@ -1,8 +1,8 @@
 {
-  "version": "2.19.1",
+  "version": "2.19.2",
   "publie_le": "2026-12-08",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.19.1/telios-2.19.1.tar.gz",
-  "sha256": "331dfb466012b9e085c8a0283661ae35903be54f2a626d7051acc7350cbb456a",
-  "notes": "La sauvegarde du Coffre-fort explique désormais en une phrase pourquoi elle protège vos customisations et vos clés USB.",
-  "signature": "608869032014d680990b2f6d9a890f2d474c6444f3b22c1235bdfe74119ac2e6234211bd7021dfa6b9660ab95a512897f554e8238b6ae02b575dea61b29f0805"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.19.2/telios-2.19.2.tar.gz",
+  "sha256": "ca9cd3e8d86d40720cf0e6fbd3e822c1c3055e5d2e5797653f4080fcabc448ea",
+  "notes": "Le Coffre-fort sur PC se lit d’un coup d’œil : l’état de votre copie de secours, et pourquoi elle protège vos customisations.",
+  "signature": "a3d9fe3a59459d88c9e92e91b3a7458c0b4b8d9b5c755e0ad64032af92a39ba95fb06c6e22b26be9969e4fa13a5f1f717c4648735efa680cb566268b36920107"
 }
