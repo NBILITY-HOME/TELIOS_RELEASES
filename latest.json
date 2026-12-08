@@ -1,8 +1,8 @@
 {
-  "version": "2.18.39",
+  "version": "2.18.40",
   "publie_le": "2026-12-08",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.39/telios-2.18.39.tar.gz",
-  "sha256": "2d67f3a487c3aa76f2b56434e5648052b17208dd31e6f46f9195d926d566368c",
-  "notes": "La console garde tout à l'écran : un parcours UAT s'enregistre jusqu'au bout, les applications récentes s'affichent sous leur vrai nom, et l'audit remis au client gagne en clarté.",
-  "signature": "3d1a358cc766041e41eaebc9fe7bab25b949a2952fa5000e587a2ae6024b9dc1adb1f6d53f5c7e9cfeaf99d4fc489fef2392c5bd402858f40b0f8701278a3300"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.40/telios-2.18.40.tar.gz",
+  "sha256": "dc2667fba22e3e1eb1e8786b5b19cc63649ff0e4e1ac8829427df4c4793d10d7",
+  "notes": "Une interface plus homogène : chaque interrupteur et chaque bouton de confirmation portent désormais les couleurs de votre thème, sur la console comme sur le poste.",
+  "signature": "b6e17fd631d286cb0f620b35ffe82cc11c99d40ee58e4ae1b6b6d3a0e97c53706f82cf8ee0a22588d64805d63fe1c73c3db4b0314e13d272caed22a72fd81e00"
 }
