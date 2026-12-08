@@ -1,8 +1,8 @@
 {
-  "version": "2.18.44",
+  "version": "2.18.45",
   "publie_le": "2026-12-08",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.44/telios-2.18.44.tar.gz",
-  "sha256": "e1b40689318be1330a0eccb35cbc66a9d060c7640e44895cfd0bb9825be77973",
-  "notes": "Une aide plus claire sur la console, rangée en onglets, et des réglages de luminosité et des formulaires mieux rejoués sur les téléphones récents.",
-  "signature": "adf9e8913a0ca3516fd807a506b2278cb6cc6112c7553c365a14499c123e1c0cf28c86d0f55a1c00a771bcae4e8781dbe2322a50a44aebe9677157621c41bc06"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.45/telios-2.18.45.tar.gz",
+  "sha256": "ff25afb8df05573d5950ac0db1553b945a9b1c5f7e963804d4fc3a7e1c2fe2ec",
+  "notes": "Des réglages de luminosité plus clairs : TELIOS dit franchement quand un téléphone limite lui-même son écran.",
+  "signature": "09c7fbb3bd4624100d0b890ef5824baf0e6b7ad810c9aeec43d2878b2cfc6fc6fc508b2426fd69cdcf99e65bdc8c15fcc61bdb4b8cdd639f5372791f0ee9aa08"
 }
