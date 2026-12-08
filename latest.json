@@ -1,8 +1,8 @@
 {
-  "version": "2.18.41",
+  "version": "2.18.42",
   "publie_le": "2026-12-08",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.41/telios-2.18.41.tar.gz",
-  "sha256": "d784c66b6666f590fe4026d04bb412666f49b6b6b3b03a2e0c3388f0ffcf9fcb",
-  "notes": "Sur la console, chaque fenêtre de saisie s'affiche en entier : explications et boutons restent visibles, sans défilement inutile quand un clavier est branché.",
-  "signature": "9db2c2aec553d7b690106c3c3d9b4b9511b0ddbaf8b3fb2aa8b8557cd0edefc206f1bb6c1eb45ae8bb485f43df2d03f83b263cc494aaf510310a0bdabbd8e60d"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.42/telios-2.18.42.tar.gz",
+  "sha256": "528d5e74b19fcb3fc66b32942ffb92546aea66ef2c4d389f98185509decff356",
+  "notes": "Sur la console tactile, tout se lit d'un coup d'œil : clavier à l'écran entier, étapes du rejeu lisibles, boutons d'action bien visibles.",
+  "signature": "16ab8cd5c3ccaaa37bc41e400574d09c3474ddca61f39e4735c25a522ad0c2002eb6ee86a16b8f69c61b42542345bc06eed7461f02e6eceeb3764c8a2f2ceb08"
 }
