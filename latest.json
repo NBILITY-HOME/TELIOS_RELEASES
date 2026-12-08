@@ -1,8 +1,8 @@
 {
-  "version": "2.18.40",
+  "version": "2.18.41",
   "publie_le": "2026-12-08",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.40/telios-2.18.40.tar.gz",
-  "sha256": "dc2667fba22e3e1eb1e8786b5b19cc63649ff0e4e1ac8829427df4c4793d10d7",
-  "notes": "Une interface plus homogène : chaque interrupteur et chaque bouton de confirmation portent désormais les couleurs de votre thème, sur la console comme sur le poste.",
-  "signature": "b6e17fd631d286cb0f620b35ffe82cc11c99d40ee58e4ae1b6b6d3a0e97c53706f82cf8ee0a22588d64805d63fe1c73c3db4b0314e13d272caed22a72fd81e00"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.41/telios-2.18.41.tar.gz",
+  "sha256": "d784c66b6666f590fe4026d04bb412666f49b6b6b3b03a2e0c3388f0ffcf9fcb",
+  "notes": "Sur la console, chaque fenêtre de saisie s'affiche en entier : explications et boutons restent visibles, sans défilement inutile quand un clavier est branché.",
+  "signature": "9db2c2aec553d7b690106c3c3d9b4b9511b0ddbaf8b3fb2aa8b8557cd0edefc206f1bb6c1eb45ae8bb485f43df2d03f83b263cc494aaf510310a0bdabbd8e60d"
 }
