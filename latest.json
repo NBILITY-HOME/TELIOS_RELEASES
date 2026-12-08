@@ -1,8 +1,8 @@
 {
-  "version": "2.18.43",
+  "version": "2.18.44",
   "publie_le": "2026-12-08",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.43/telios-2.18.43.tar.gz",
-  "sha256": "60655cd0e89e939ba9ca5be00d3ede8f3bc04e6f3418dbc1d87e28973b51246a",
-  "notes": "Une console plus nette encore : chaque bouton garde sa couleur, les bilans et les listes se lisent sans un mot coupé.",
-  "signature": "9f038536ee98601e8c1d6ea5762e47885b666e70d7b6307329f645de1f0b0af7cc8a52d2813659fdb580feca91f4f13fbd226f6aa62967bae201117aefad8d0d"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.44/telios-2.18.44.tar.gz",
+  "sha256": "e1b40689318be1330a0eccb35cbc66a9d060c7640e44895cfd0bb9825be77973",
+  "notes": "Une aide plus claire sur la console, rangée en onglets, et des réglages de luminosité et des formulaires mieux rejoués sur les téléphones récents.",
+  "signature": "adf9e8913a0ca3516fd807a506b2278cb6cc6112c7553c365a14499c123e1c0cf28c86d0f55a1c00a771bcae4e8781dbe2322a50a44aebe9677157621c41bc06"
 }
