@@ -1,8 +1,8 @@
 {
-  "version": "2.18.45",
+  "version": "2.18.46",
   "publie_le": "2026-12-08",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.45/telios-2.18.45.tar.gz",
-  "sha256": "ff25afb8df05573d5950ac0db1553b945a9b1c5f7e963804d4fc3a7e1c2fe2ec",
-  "notes": "Des réglages de luminosité plus clairs : TELIOS dit franchement quand un téléphone limite lui-même son écran.",
-  "signature": "09c7fbb3bd4624100d0b890ef5824baf0e6b7ad810c9aeec43d2878b2cfc6fc6fc508b2426fd69cdcf99e65bdc8c15fcc61bdb4b8cdd639f5372791f0ee9aa08"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.46/telios-2.18.46.tar.gz",
+  "sha256": "e4bd03582ddf6b069dad1449613de2a2ea95bc45bdf4fcb13527fb809e1c0b5a",
+  "notes": "Remettez une clé USB à neuf sans quitter la console : un formatage protégé par une double confirmation, puis relu avant d’être déclaré réussi.",
+  "signature": "1163e65d9b423418f2c0694b4b4b72a0fab70abf1ec0cadd71bf5003b14c2e17c875046002e3fc668abb7ec1dbdacd3b7b0f487e3ca5685b5eb6e2b609525004"
 }
