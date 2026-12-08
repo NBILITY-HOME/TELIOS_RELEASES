@@ -1,8 +1,8 @@
 {
-  "version": "2.18.42",
+  "version": "2.18.43",
   "publie_le": "2026-12-08",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.42/telios-2.18.42.tar.gz",
-  "sha256": "528d5e74b19fcb3fc66b32942ffb92546aea66ef2c4d389f98185509decff356",
-  "notes": "Sur la console tactile, tout se lit d'un coup d'œil : clavier à l'écran entier, étapes du rejeu lisibles, boutons d'action bien visibles.",
-  "signature": "16ab8cd5c3ccaaa37bc41e400574d09c3474ddca61f39e4735c25a522ad0c2002eb6ee86a16b8f69c61b42542345bc06eed7461f02e6eceeb3764c8a2f2ceb08"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.18.43/telios-2.18.43.tar.gz",
+  "sha256": "60655cd0e89e939ba9ca5be00d3ede8f3bc04e6f3418dbc1d87e28973b51246a",
+  "notes": "Une console plus nette encore : chaque bouton garde sa couleur, les bilans et les listes se lisent sans un mot coupé.",
+  "signature": "9f038536ee98601e8c1d6ea5762e47885b666e70d7b6307329f645de1f0b0af7cc8a52d2813659fdb580feca91f4f13fbd226f6aa62967bae201117aefad8d0d"
 }
