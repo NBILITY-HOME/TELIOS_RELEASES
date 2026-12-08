@@ -1,8 +1,8 @@
 {
-  "version": "2.19.2",
+  "version": "2.19.3",
   "publie_le": "2026-12-08",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.19.2/telios-2.19.2.tar.gz",
-  "sha256": "ca9cd3e8d86d40720cf0e6fbd3e822c1c3055e5d2e5797653f4080fcabc448ea",
-  "notes": "Le Coffre-fort sur PC se lit d’un coup d’œil : l’état de votre copie de secours, et pourquoi elle protège vos customisations.",
-  "signature": "a3d9fe3a59459d88c9e92e91b3a7458c0b4b8d9b5c755e0ad64032af92a39ba95fb06c6e22b26be9969e4fa13a5f1f717c4648735efa680cb566268b36920107"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.19.3/telios-2.19.3.tar.gz",
+  "sha256": "3ee30b5024f1fd4dcf6afc5ca71d90961a3bf8634e69a4a688887939e97c3d79",
+  "notes": "Un réseau Wi-Fi absent au moment du rejeu n'est plus un échec : il est configuré, signalé en orange et noté au rapport. Et vos nouveaux scénarios apparaissent aussitôt dans Préparer.",
+  "signature": "5b1befe42f24ec32b00f1c8f4dd2bd23b5e51d03e4fbb645b79053fcf3f960cc820b01e19326441f462996f77a12cdf8a606a535dd833bf49a27133ca77e8b02"
 }
