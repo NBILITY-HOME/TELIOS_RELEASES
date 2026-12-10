@@ -1,8 +1,8 @@
 {
-  "version": "2.22.0",
+  "version": "2.22.1",
   "publie_le": "2026-12-10",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.0/telios-2.22.0.tar.gz",
-  "sha256": "4d0e83fbdc1795b80e281e488fc6ff658c54b948ba51ecd43485925052d1263a",
-  "notes": "Votre console vous prévient en grand, sur ses deux écrans, de débrancher l’écran HDMI avant de redémarrer ou de s’éteindre : elle repart à coup sûr, sans rester figée au démarrage.",
-  "signature": "aa1a212a99019810768ed78ca10f6375bc2168a3e5b0852ef1f5ae0ca2f727648d3bb91613b3e4c69c76fd30010216ad3dcbd7fedf162d995621baf4c408250d"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.1/telios-2.22.1.tar.gz",
+  "sha256": "f3863ea4e36f336cd0973501172b5c2b653c9a79400e40fd04f7d043ca20f51f",
+  "notes": "Branchez un écran HDMI et un écran DisplayPort à votre console : chacun affiche TELIOS, et au redémarrage la console vous guide écran par écran jusqu’au compte à rebours, pour repartir à coup sûr.",
+  "signature": "a4441de7640b2a99ed3020df6b7241a773037a894f67e6e7c9811c51ba245184fc56a223eaef5f92c74abef9366dcb22e3011d9f7a28755caa57f6dcb5125900"
 }
