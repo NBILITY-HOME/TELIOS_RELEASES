@@ -1,8 +1,8 @@
 {
-  "version": "2.19.3",
-  "publie_le": "2026-12-08",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.19.3/telios-2.19.3.tar.gz",
-  "sha256": "3ee30b5024f1fd4dcf6afc5ca71d90961a3bf8634e69a4a688887939e97c3d79",
-  "notes": "Un réseau Wi-Fi absent au moment du rejeu n'est plus un échec : il est configuré, signalé en orange et noté au rapport. Et vos nouveaux scénarios apparaissent aussitôt dans Préparer.",
-  "signature": "5b1befe42f24ec32b00f1c8f4dd2bd23b5e51d03e4fbb645b79053fcf3f960cc820b01e19326441f462996f77a12cdf8a606a535dd833bf49a27133ca77e8b02"
+  "version": "2.19.4",
+  "publie_le": "2026-12-10",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.19.4/telios-2.19.4.tar.gz",
+  "sha256": "90baed4e9adfbe26d6a608923432ddd8827d80cfff9ccd6a326f372cf84485eb",
+  "notes": "Les rapports distinguent désormais clairement un réseau Wi-Fi absent sur place : il est configuré, signalé en orange, et noté comme non testé plutôt que comme un échec.",
+  "signature": "ab735161ddc3759c9814632b3ffbf26c0dca47fba123cd6731ad4f485213c7bb18f566e08fe71768425de937b325fb097c7fa52181ccd3406fdf29518d16e901"
 }
