@@ -1,8 +1,8 @@
 {
-  "version": "2.19.4",
+  "version": "2.19.5",
   "publie_le": "2026-12-10",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.19.4/telios-2.19.4.tar.gz",
-  "sha256": "90baed4e9adfbe26d6a608923432ddd8827d80cfff9ccd6a326f372cf84485eb",
-  "notes": "Les rapports distinguent désormais clairement un réseau Wi-Fi absent sur place : il est configuré, signalé en orange, et noté comme non testé plutôt que comme un échec.",
-  "signature": "ab735161ddc3759c9814632b3ffbf26c0dca47fba123cd6731ad4f485213c7bb18f566e08fe71768425de937b325fb097c7fa52181ccd3406fdf29518d16e901"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.19.5/telios-2.19.5.tar.gz",
+  "sha256": "8b98a6b0137ef55b94d8ba1621f8ef3aed0932d04f4db813c7584684d6d905a8",
+  "notes": "Un téléphone resté sur son écran de verrouillage est désormais signalé clairement avant le rejeu : un geste pour le déverrouiller, et tout repart.",
+  "signature": "d5763b5b889c257034b96e8e20d04c9182c1c071f9d7d9f50ec6a0df3b9fbafcf1301c8caf40111f4ad95027fdbaa7a2b0c56393a30f4c829ff210ed9aabad01"
 }
