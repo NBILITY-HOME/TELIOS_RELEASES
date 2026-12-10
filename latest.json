@@ -1,8 +1,8 @@
 {
-  "version": "2.22.2",
+  "version": "2.22.3",
   "publie_le": "2026-12-11",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.2/telios-2.22.2.tar.gz",
-  "sha256": "1e4f5408cbdef739e623bcd8ff3d0228ea25115f6b4cd2b5d82b43ef9ecf919d",
-  "notes": "Votre licence voyage désormais avec la sauvegarde du Coffre-fort : après une réinstallation, une restauration remet le poste en service sans ressaisie, et TELIOS vous guide si une licence manque.",
-  "signature": "2c34017a6b5c8edbd6fc6fe11909e131049209e3487ddf7ff5632cb6cede6eae4b6b8a5324606f8cf413a46cb076d6f834ce78912056b2c44e734ab20fe9db07"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.3/telios-2.22.3.tar.gz",
+  "sha256": "ecee1fe1969103b82d61515b74dbed98465a7c92b36c17fcd55d8226a65709c2",
+  "notes": "Votre console affiche TELIOS sur son propre écran dès le démarrage, même avec un écran HDMI déjà branché : tout reste à portée de doigt.",
+  "signature": "799c694fc38914e73af6ec2d658668f447236a48078cc0f1e99e1e0868183e5bf624a58dd38ffc904b0d3cc54cf2f9ee0e2f3dcf91e6a5b9afddb3799d6d3502"
 }
