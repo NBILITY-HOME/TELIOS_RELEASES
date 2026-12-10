@@ -1,8 +1,8 @@
 {
-  "version": "2.20.0",
+  "version": "2.20.1",
   "publie_le": "2026-12-10",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.20.0/telios-2.20.0.tar.gz",
-  "sha256": "4db23aa7f75786c053a39014948a0784fd0a54b38018d5eca9fb089d07d5cb38",
-  "notes": "Rangez vos scénarios UAT en groupes : choisissez un groupe pour ne voir que ses scénarios, supprimez en un geste, et sauvegardez toute votre bibliothèque avec ses groupes pour la retrouver sur un nouveau poste.",
-  "signature": "13fab9bc016037c32538a2101a051552b1a76fbb0f2df40b49a8e59249da8ed9a5c22c9c43ec23361918c40f9cfdf8376069a4d7b3fd33f3a13e3b643a50c207"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.20.1/telios-2.20.1.tar.gz",
+  "sha256": "ec441ceedbf3f1a811c406f40b695bcba3e5a2a82462981a2c5c437c7e150d0f",
+  "notes": "Dans vos rapports PDF, une poignée cuivre bien visible se saisit d'un doigt pour parcourir le document en un geste, même sur les longs rapports.",
+  "signature": "ac52090d1f9412cda5c8efa020160383616eef5ec642b3c908b522f1af7b34a56bc1668d1f76ea777e458dff59008884deae1ed66078c0a6121a9384dd15960c"
 }
