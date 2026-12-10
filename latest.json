@@ -1,8 +1,8 @@
 {
-  "version": "2.20.1",
+  "version": "2.21.0",
   "publie_le": "2026-12-10",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.20.1/telios-2.20.1.tar.gz",
-  "sha256": "ec441ceedbf3f1a811c406f40b695bcba3e5a2a82462981a2c5c437c7e150d0f",
-  "notes": "Dans vos rapports PDF, une poignée cuivre bien visible se saisit d'un doigt pour parcourir le document en un geste, même sur les longs rapports.",
-  "signature": "ac52090d1f9412cda5c8efa020160383616eef5ec642b3c908b522f1af7b34a56bc1668d1f76ea777e458dff59008884deae1ed66078c0a6121a9384dd15960c"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.21.0/telios-2.21.0.tar.gz",
+  "sha256": "3fccd56af618c31326bc0d0d686dedb5b8898639042f4bffceccdb9516ffc2fb",
+  "notes": "Validation UAT : suivez chaque étape sur un écran large, revenez en arrière pour relire, capturez l’écran du téléphone et joignez-le à votre rapport signé, ou affichez-le en grand sur un second écran.",
+  "signature": "7395d1748719029429a98ef0eec4b0213de6e4bade839eb7871c05e21abbeba43ffb5bd6bc497e75208c9c57d711cb39832e3b480171566e2a7bf0f274988309"
 }
