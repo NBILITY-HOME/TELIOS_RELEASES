@@ -1,8 +1,8 @@
 {
-  "version": "2.19.5",
+  "version": "2.20.0",
   "publie_le": "2026-12-10",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.19.5/telios-2.19.5.tar.gz",
-  "sha256": "8b98a6b0137ef55b94d8ba1621f8ef3aed0932d04f4db813c7584684d6d905a8",
-  "notes": "Un téléphone resté sur son écran de verrouillage est désormais signalé clairement avant le rejeu : un geste pour le déverrouiller, et tout repart.",
-  "signature": "d5763b5b889c257034b96e8e20d04c9182c1c071f9d7d9f50ec6a0df3b9fbafcf1301c8caf40111f4ad95027fdbaa7a2b0c56393a30f4c829ff210ed9aabad01"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.20.0/telios-2.20.0.tar.gz",
+  "sha256": "4db23aa7f75786c053a39014948a0784fd0a54b38018d5eca9fb089d07d5cb38",
+  "notes": "Rangez vos scénarios UAT en groupes : choisissez un groupe pour ne voir que ses scénarios, supprimez en un geste, et sauvegardez toute votre bibliothèque avec ses groupes pour la retrouver sur un nouveau poste.",
+  "signature": "13fab9bc016037c32538a2101a051552b1a76fbb0f2df40b49a8e59249da8ed9a5c22c9c43ec23361918c40f9cfdf8376069a4d7b3fd33f3a13e3b643a50c207"
 }
