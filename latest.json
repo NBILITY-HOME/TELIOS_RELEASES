@@ -1,8 +1,8 @@
 {
-  "version": "2.21.0",
+  "version": "2.22.0",
   "publie_le": "2026-12-10",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.21.0/telios-2.21.0.tar.gz",
-  "sha256": "3fccd56af618c31326bc0d0d686dedb5b8898639042f4bffceccdb9516ffc2fb",
-  "notes": "Validation UAT : suivez chaque étape sur un écran large, revenez en arrière pour relire, capturez l’écran du téléphone et joignez-le à votre rapport signé, ou affichez-le en grand sur un second écran.",
-  "signature": "7395d1748719029429a98ef0eec4b0213de6e4bade839eb7871c05e21abbeba43ffb5bd6bc497e75208c9c57d711cb39832e3b480171566e2a7bf0f274988309"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.0/telios-2.22.0.tar.gz",
+  "sha256": "4d0e83fbdc1795b80e281e488fc6ff658c54b948ba51ecd43485925052d1263a",
+  "notes": "Votre console vous prévient en grand, sur ses deux écrans, de débrancher l’écran HDMI avant de redémarrer ou de s’éteindre : elle repart à coup sûr, sans rester figée au démarrage.",
+  "signature": "aa1a212a99019810768ed78ca10f6375bc2168a3e5b0852ef1f5ae0ca2f727648d3bb91613b3e4c69c76fd30010216ad3dcbd7fedf162d995621baf4c408250d"
 }
