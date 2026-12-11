@@ -1,8 +1,8 @@
 {
-  "version": "2.22.9",
+  "version": "2.22.10",
   "publie_le": "2026-12-11",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.9/telios-2.22.9.tar.gz",
-  "sha256": "9d0cc733237555c3a21f423d213efcb64975ab2b560217e19cf49b348591b899",
-  "notes": "Le verdict d’un scénario rejoué se lit d’un coup d’œil : ce qui a été vérifié, l’appareil et le rapport signé avec son QR code, côte à côte, sur la console comme sur PC.",
-  "signature": "bbc457884c40a9a9a162bfe41a7213a7e68a94994cacf07d48d0163b543c2a7fbec90490727325808110f201adc17762ea09bea2b254978ed7f5022226977c07"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.10/telios-2.22.10.tar.gz",
+  "sha256": "a74bf7635341d2fc3b0f50c7f7f0716458306545a03c1ea52cf8409cd0ff91b3",
+  "notes": "Vos scénarios savent désormais glisser : listes, pages, carrousels, messages balayés, tiroirs et feuilles du bas s'enregistrent et se rejouent sur tous vos téléphones, et chaque glissé est vérifié à l'écran.",
+  "signature": "4153703ed84ecb54b92637e1001fe057a8f7bc91ee89ca7beb1c804d29111e107be01b9854942d9acd7c9d6bc749e9bc556e27aa508e42d2121ba78d194e4500"
 }
