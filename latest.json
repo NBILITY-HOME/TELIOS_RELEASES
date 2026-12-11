@@ -1,8 +1,8 @@
 {
-  "version": "2.22.3",
+  "version": "2.22.4",
   "publie_le": "2026-12-11",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.3/telios-2.22.3.tar.gz",
-  "sha256": "ecee1fe1969103b82d61515b74dbed98465a7c92b36c17fcd55d8226a65709c2",
-  "notes": "Votre console affiche TELIOS sur son propre écran dès le démarrage, même avec un écran HDMI déjà branché : tout reste à portée de doigt.",
-  "signature": "799c694fc38914e73af6ec2d658668f447236a48078cc0f1e99e1e0868183e5bf624a58dd38ffc904b0d3cc54cf2f9ee0e2f3dcf91e6a5b9afddb3799d6d3502"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.4/telios-2.22.4.tar.gz",
+  "sha256": "f1e51a55faae5e783b1cfdef1f1a7d14a065d6a4c2c8b754a476a735453382ab",
+  "notes": "Sur l’écran externe, le téléphone s’affiche en grand, au centre exact de l’écran, avec ses informations bien dégagées à sa droite : idéal pour suivre un rejeu à plusieurs.",
+  "signature": "9a7263e4212cc66cfef051fbd41fc16e2e87c0f9802216f763142c469bd53fc505768364f8bcae4320ee161032804682a42beb0f980625e113c05421775dd30c"
 }
