@@ -1,8 +1,8 @@
 {
-  "version": "2.22.6",
+  "version": "2.22.7",
   "publie_le": "2026-12-11",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.6/telios-2.22.6.tar.gz",
-  "sha256": "25e7af9cd3bd105fbb0bf9916c6bce4b1d3bab811b3b26494df71e197fd1feb4",
-  "notes": "Des rapports encore plus clairs : quand une application cesse de répondre pendant un rejeu, TELIOS en nomme désormais la cause exacte, lue dans le journal d'Android.",
-  "signature": "f1553865bc10e736d6ee7dbc4b85c60886bd71a4b24f7f17e003d7cbc3aa29d4299e3aab9768709f375f400fa7a45a3bdf095a88447b2d08dccd84c265ceff00"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.7/telios-2.22.7.tar.gz",
+  "sha256": "1382a39b73cac65228e914eb9b0187a0e11ffdd797ee6e5e810c8d89fb5c5cd2",
+  "notes": "Un code de verrouillage retiré est désormais confirmé avec plus de fiabilité, sur tous les téléphones, même ceux qui mettent un instant à le prendre en compte.",
+  "signature": "ef155e9413b4d1d4239ec7d9e34937e748483cdef4d63441d4f512d26e1ce6ec6ec1c4a6c221142e52461b28d8ffbb12d2a1f0f5ae1f4894bcf60b3e711f900f"
 }
