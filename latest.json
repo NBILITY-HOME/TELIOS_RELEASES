@@ -1,8 +1,8 @@
 {
-  "version": "2.22.7",
+  "version": "2.22.8",
   "publie_le": "2026-12-11",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.7/telios-2.22.7.tar.gz",
-  "sha256": "1382a39b73cac65228e914eb9b0187a0e11ffdd797ee6e5e810c8d89fb5c5cd2",
-  "notes": "Un code de verrouillage retiré est désormais confirmé avec plus de fiabilité, sur tous les téléphones, même ceux qui mettent un instant à le prendre en compte.",
-  "signature": "ef155e9413b4d1d4239ec7d9e34937e748483cdef4d63441d4f512d26e1ce6ec6ec1c4a6c221142e52461b28d8ffbb12d2a1f0f5ae1f4894bcf60b3e711f900f"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.8/telios-2.22.8.tar.gz",
+  "sha256": "9dde7f275b975fb916e527757c29135f87fc43791e0caa5f10a087dbca45d694",
+  "notes": "Chaque nouvelle version de TELIOS est vérifiée avec encore plus de rigueur avant de vous parvenir, pour des interventions toujours plus fiables.",
+  "signature": "2e1e88f2e7e947b042736c8f2d7aec43c7e07b0a24a778cf6c55f1e1934c5a574bce68261463586130a44c914f56e6d864544f48cbb2ffe76ecd282e91cf3d00"
 }
