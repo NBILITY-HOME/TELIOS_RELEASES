@@ -1,8 +1,8 @@
 {
-  "version": "2.22.4",
+  "version": "2.22.5",
   "publie_le": "2026-12-11",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.4/telios-2.22.4.tar.gz",
-  "sha256": "f1e51a55faae5e783b1cfdef1f1a7d14a065d6a4c2c8b754a476a735453382ab",
-  "notes": "Sur l’écran externe, le téléphone s’affiche en grand, au centre exact de l’écran, avec ses informations bien dégagées à sa droite : idéal pour suivre un rejeu à plusieurs.",
-  "signature": "9a7263e4212cc66cfef051fbd41fc16e2e87c0f9802216f763142c469bd53fc505768364f8bcae4320ee161032804682a42beb0f980625e113c05421775dd30c"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.5/telios-2.22.5.tar.gz",
+  "sha256": "7d6bc2904d6043a71aad3a43c71a6ad0506422d67c378b7e5bec185f62d8583e",
+  "notes": "À la fin d’un rejeu, l’écran externe affiche son résultat en grand — verdict, étapes réussies, durée et preuve : toute l’équipe voit d’un coup d’œil si le scénario est passé.",
+  "signature": "9217b731a9a2dca77549b94f6ec928b795238302bf3e846ae6be6a86f948be12fb863e187415a30bcb5fe324d803dfec7650692bf8b28e77add74fb6e799c505"
 }
