@@ -1,8 +1,8 @@
 {
-  "version": "2.22.10",
+  "version": "2.22.11",
   "publie_le": "2026-12-11",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.10/telios-2.22.10.tar.gz",
-  "sha256": "a74bf7635341d2fc3b0f50c7f7f0716458306545a03c1ea52cf8409cd0ff91b3",
-  "notes": "Vos scénarios savent désormais glisser : listes, pages, carrousels, messages balayés, tiroirs et feuilles du bas s'enregistrent et se rejouent sur tous vos téléphones, et chaque glissé est vérifié à l'écran.",
-  "signature": "4153703ed84ecb54b92637e1001fe057a8f7bc91ee89ca7beb1c804d29111e107be01b9854942d9acd7c9d6bc749e9bc556e27aa508e42d2121ba78d194e4500"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.11/telios-2.22.11.tar.gz",
+  "sha256": "84ceb4a8ed22ccb2b3283e5bb1a6d286b97520885f4c2e5585544b00ef7c6e17",
+  "notes": "L'application TELIOS posée sur les téléphones s'adapte désormais à chaque écran : terminaux durcis compacts comme le Zebra TC52, mode paysage et grands caractères. L'état du service se lit d'un coup d'œil, partout.",
+  "signature": "79d377cbcd8f46907f0134f5d070036a6292a82f865adc97570e93b57a145251ae5c1618d2a25ec587c6688f5a9c0d2f31cbff721c20e29e869eb0dfd072f50c"
 }
