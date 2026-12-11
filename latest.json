@@ -1,8 +1,8 @@
 {
-  "version": "2.22.8",
+  "version": "2.22.9",
   "publie_le": "2026-12-11",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.8/telios-2.22.8.tar.gz",
-  "sha256": "9dde7f275b975fb916e527757c29135f87fc43791e0caa5f10a087dbca45d694",
-  "notes": "Chaque nouvelle version de TELIOS est vérifiée avec encore plus de rigueur avant de vous parvenir, pour des interventions toujours plus fiables.",
-  "signature": "2e1e88f2e7e947b042736c8f2d7aec43c7e07b0a24a778cf6c55f1e1934c5a574bce68261463586130a44c914f56e6d864544f48cbb2ffe76ecd282e91cf3d00"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.9/telios-2.22.9.tar.gz",
+  "sha256": "9d0cc733237555c3a21f423d213efcb64975ab2b560217e19cf49b348591b899",
+  "notes": "Le verdict d’un scénario rejoué se lit d’un coup d’œil : ce qui a été vérifié, l’appareil et le rapport signé avec son QR code, côte à côte, sur la console comme sur PC.",
+  "signature": "bbc457884c40a9a9a162bfe41a7213a7e68a94994cacf07d48d0163b543c2a7fbec90490727325808110f201adc17762ea09bea2b254978ed7f5022226977c07"
 }
