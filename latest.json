@@ -1,8 +1,8 @@
 {
-  "version": "2.22.11",
+  "version": "2.22.12",
   "publie_le": "2026-12-11",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.11/telios-2.22.11.tar.gz",
-  "sha256": "84ceb4a8ed22ccb2b3283e5bb1a6d286b97520885f4c2e5585544b00ef7c6e17",
-  "notes": "L'application TELIOS posée sur les téléphones s'adapte désormais à chaque écran : terminaux durcis compacts comme le Zebra TC52, mode paysage et grands caractères. L'état du service se lit d'un coup d'œil, partout.",
-  "signature": "79d377cbcd8f46907f0134f5d070036a6292a82f865adc97570e93b57a145251ae5c1618d2a25ec587c6688f5a9c0d2f31cbff721c20e29e869eb0dfd072f50c"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.12/telios-2.22.12.tar.gz",
+  "sha256": "f91c19f3aa1318d6249bd7cebbede6785dffce1e9b62ef35c9bd4aef3c3cbc0b",
+  "notes": "TELIOS rejoue désormais le double appui et le glisser-déposer, jugés sur leur effet réel à l'écran. Sur les téléphones, l'application TELIOS est plus compacte : boutons et aide tiennent sur les plus petits écrans.",
+  "signature": "0f522950e0f08f34c10ef53966ce2c62378b705156b424eee118f5d0a45c2e5f28a460a0bb1e92acb19cc724c729781d07ea328f9f7fbd68eba5318681ef3e0f"
 }
