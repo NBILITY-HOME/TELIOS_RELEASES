@@ -1,8 +1,8 @@
 {
-  "version": "2.22.12",
-  "publie_le": "2026-12-11",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.12/telios-2.22.12.tar.gz",
-  "sha256": "f91c19f3aa1318d6249bd7cebbede6785dffce1e9b62ef35c9bd4aef3c3cbc0b",
-  "notes": "TELIOS rejoue désormais le double appui et le glisser-déposer, jugés sur leur effet réel à l'écran. Sur les téléphones, l'application TELIOS est plus compacte : boutons et aide tiennent sur les plus petits écrans.",
-  "signature": "0f522950e0f08f34c10ef53966ce2c62378b705156b424eee118f5d0a45c2e5f28a460a0bb1e92acb19cc724c729781d07ea328f9f7fbd68eba5318681ef3e0f"
+  "version": "2.22.13",
+  "publie_le": "2026-12-12",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.13/telios-2.22.13.tar.gz",
+  "sha256": "9b1f692498d7d8bb0053bb6b86c4a90fe9190f3348c17dc06cf1275fdc09fc16",
+  "notes": "Les glissés et glisser-déposer rejoués retrouvent désormais d'eux-mêmes l'élément à saisir sur les écrans compacts, comme ceux des terminaux durcis : vos scénarios passent d'un modèle à l'autre sans retouche.",
+  "signature": "23982670274931f2055a0b17c6feb3ffe6fb7727951de8054f124169293d826e57a5eafb07478035c22c98417a9e5073d972cebb85d53d4d74b1d4b0df840607"
 }
