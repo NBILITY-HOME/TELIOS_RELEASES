@@ -1,8 +1,8 @@
 {
-  "version": "2.22.14",
+  "version": "2.22.15",
   "publie_le": "2026-12-12",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.14/telios-2.22.14.tar.gz",
-  "sha256": "fd422ba4006d0fd7ed03bdcd09931c8be9f063925593b1a320efc5e6b9a2008d",
-  "notes": "Le glisser-déposer rejoué s'adapte à la hauteur de chaque écran : quand la zone de dépôt dépasse, TELIOS fait défiler la page avant de déposer, puis vérifie le résultat.",
-  "signature": "6ef298184ccb56fb3aa14093e92efd5be4c156c97893ca9df8d0babe51258ba683a4e622dd11bb2ef460d8337261520fe122bdf6c71c78ae407e4d662295120f"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.15/telios-2.22.15.tar.gz",
+  "sha256": "8a39a013c5c883990c0a02b73a70603fa2221a183c07ffeac984692065954732",
+  "notes": "Les terminaux à petit écran, comme le Zebra TC52, sont pilotés aussi sûrement que les grands : Wi-Fi et luminosité relus sur l'afficheur, boutons visés dans leur part visible, pages parcourues jusqu'au bout.",
+  "signature": "ad2fc84ff42467b31ce8a2fc01a011a835fd38f5e3da29cc7e4b25a980b74d946ffbe2bf59f8cae8eebb09df2114469d7169bc349604b6b312a250483b0aec0f"
 }
