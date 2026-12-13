@@ -1,8 +1,8 @@
 {
-  "version": "2.22.15",
-  "publie_le": "2026-12-12",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.15/telios-2.22.15.tar.gz",
-  "sha256": "8a39a013c5c883990c0a02b73a70603fa2221a183c07ffeac984692065954732",
-  "notes": "Les terminaux à petit écran, comme le Zebra TC52, sont pilotés aussi sûrement que les grands : Wi-Fi et luminosité relus sur l'afficheur, boutons visés dans leur part visible, pages parcourues jusqu'au bout.",
-  "signature": "ad2fc84ff42467b31ce8a2fc01a011a835fd38f5e3da29cc7e4b25a980b74d946ffbe2bf59f8cae8eebb09df2114469d7169bc349604b6b312a250483b0aec0f"
+  "version": "2.22.16",
+  "publie_le": "2026-12-13",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.16/telios-2.22.16.tar.gz",
+  "sha256": "16a4971f19bdfe6026ec80734adc41b2847097dea551671c4ce08812c150ae08",
+  "notes": "L'onglet Banc UAT fait place au parc : vos téléphones sur toute la largeur, trois par rangée, des flèches pour tourner les pages quand le parc grandit, et l'état du moteur sur une seule ligne.",
+  "signature": "cbc2995de735fcd01864d378f62aff9d6d6f5e4fa283f670c767a69df31e6f10db737843ee55b62fdfe0ee005c373dad37aa65789aabfbc6c7ad2f8c20efe200"
 }
