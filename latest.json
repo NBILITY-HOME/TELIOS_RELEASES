@@ -1,8 +1,8 @@
 {
-  "version": "2.22.16",
+  "version": "2.22.17",
   "publie_le": "2026-12-13",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.16/telios-2.22.16.tar.gz",
-  "sha256": "16a4971f19bdfe6026ec80734adc41b2847097dea551671c4ce08812c150ae08",
-  "notes": "L'onglet Banc UAT fait place au parc : vos téléphones sur toute la largeur, trois par rangée, des flèches pour tourner les pages quand le parc grandit, et l'état du moteur sur une seule ligne.",
-  "signature": "cbc2995de735fcd01864d378f62aff9d6d6f5e4fa283f670c767a69df31e6f10db737843ee55b62fdfe0ee005c373dad37aa65789aabfbc6c7ad2f8c20efe200"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.17/telios-2.22.17.tar.gz",
+  "sha256": "d3f2ee01b58b1a829e70cae13c88b0528bfad6f91ef3bdbf3fd12a3449a6225c",
+  "notes": "Le Banc UAT montre désormais, contrôle par contrôle, ce qui a été vérifié sur chacun de vos téléphones connectés, et des campagnes longues qui vont jusqu'au bout.",
+  "signature": "e0d6c51c30d3f5466a700c448b2d62e07bc523a391c571cf07ea36320f387a5ece1dfb5ac1c6639159bf9ece3c830ec8718cad569a97760d77651245b42a2807"
 }
