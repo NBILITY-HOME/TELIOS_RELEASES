@@ -1,8 +1,8 @@
 {
-  "version": "2.22.20",
+  "version": "2.22.21",
   "publie_le": "2026-12-14",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.20/telios-2.22.20.tar.gz",
-  "sha256": "56b597dc182f5b0e92c898e59510b44742345e186592d431610af71c9ad5bbab",
-  "notes": "Le Banc UAT rejoue désormais le bon bouton quand plusieurs portent le même nom : TELIOS retient la carte où il a été touché, sur téléphone comme sur tablette.",
-  "signature": "e78583ae522087699e50bef2c8cb2e864f1fa936cfc32f784ecd18eb1d170fd9ca85cd05a45e08113a03e77f35a62c1f3728a3f00a466f059aa53400630d6d0a"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.21/telios-2.22.21.tar.gz",
+  "sha256": "d7e7db6141a4b9f2013683acf0ca43d7ad3d251c6f7c9fb325ede2691ee03384",
+  "notes": "Le Banc UAT se remet à neuf d'un clic : un bouton purge le bilan de campagne affiché, et les procès-verbaux restent à portée de main dans le dossier des rapports.",
+  "signature": "4eed35ed04b8ff45827bc3717fff586f295c739486f2cf48926a2d9c77a98859d15b98b5e13201df6e9bcf5075aededaa73bc987036a76e61de4680db72ec30a"
 }
