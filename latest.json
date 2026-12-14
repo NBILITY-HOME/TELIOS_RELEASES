@@ -1,8 +1,8 @@
 {
-  "version": "2.22.18",
+  "version": "2.22.19",
   "publie_le": "2026-12-14",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.18/telios-2.22.18.tar.gz",
-  "sha256": "f4a676d2ae68a7e0a05838a6d6b73a93979b0ed2c0a53d6382a637d649ca556d",
-  "notes": "Vos tests automatiques gagnent en fiabilité sur les téléphones Samsung et les tablettes : glisser-déposer et listes déroulantes sont désormais rejoués comme au doigt.",
-  "signature": "216b429e8c2c9970593e82eaea7fe866135c125c70b60724c1ac3af549e689e8b7a2c6512da5ff6af2238899132502dd96b744415c35542f2615743491ba4e08"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.19/telios-2.22.19.tar.gz",
+  "sha256": "5370402b872d3c90b2eeca40264499b31a1065b286bb04d72d39b447ecd15ca1",
+  "notes": "Les campagnes du Banc UAT gagnent en régularité : chaque écran de test s'ouvre au bon endroit et la navigation entre applications est rejouée avec plus de précision.",
+  "signature": "3b999f151837a753cd8461bac5c69d96a373e1a778c7d4374a82adaaf7bcc850ac1bf04680e3c2917636384029d71e3632baa3d086bba9e09e710facffbda40f"
 }
