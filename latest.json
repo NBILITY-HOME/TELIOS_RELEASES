@@ -1,8 +1,8 @@
 {
-  "version": "2.22.17",
-  "publie_le": "2026-12-13",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.17/telios-2.22.17.tar.gz",
-  "sha256": "d3f2ee01b58b1a829e70cae13c88b0528bfad6f91ef3bdbf3fd12a3449a6225c",
-  "notes": "Le Banc UAT montre désormais, contrôle par contrôle, ce qui a été vérifié sur chacun de vos téléphones connectés, et des campagnes longues qui vont jusqu'au bout.",
-  "signature": "e0d6c51c30d3f5466a700c448b2d62e07bc523a391c571cf07ea36320f387a5ece1dfb5ac1c6639159bf9ece3c830ec8718cad569a97760d77651245b42a2807"
+  "version": "2.22.18",
+  "publie_le": "2026-12-14",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.18/telios-2.22.18.tar.gz",
+  "sha256": "f4a676d2ae68a7e0a05838a6d6b73a93979b0ed2c0a53d6382a637d649ca556d",
+  "notes": "Vos tests automatiques gagnent en fiabilité sur les téléphones Samsung et les tablettes : glisser-déposer et listes déroulantes sont désormais rejoués comme au doigt.",
+  "signature": "216b429e8c2c9970593e82eaea7fe866135c125c70b60724c1ac3af549e689e8b7a2c6512da5ff6af2238899132502dd96b744415c35542f2615743491ba4e08"
 }
