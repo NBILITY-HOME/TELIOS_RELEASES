@@ -1,8 +1,8 @@
 {
-  "version": "2.22.19",
+  "version": "2.22.20",
   "publie_le": "2026-12-14",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.19/telios-2.22.19.tar.gz",
-  "sha256": "5370402b872d3c90b2eeca40264499b31a1065b286bb04d72d39b447ecd15ca1",
-  "notes": "Les campagnes du Banc UAT gagnent en régularité : chaque écran de test s'ouvre au bon endroit et la navigation entre applications est rejouée avec plus de précision.",
-  "signature": "3b999f151837a753cd8461bac5c69d96a373e1a778c7d4374a82adaaf7bcc850ac1bf04680e3c2917636384029d71e3632baa3d086bba9e09e710facffbda40f"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.22.20/telios-2.22.20.tar.gz",
+  "sha256": "56b597dc182f5b0e92c898e59510b44742345e186592d431610af71c9ad5bbab",
+  "notes": "Le Banc UAT rejoue désormais le bon bouton quand plusieurs portent le même nom : TELIOS retient la carte où il a été touché, sur téléphone comme sur tablette.",
+  "signature": "e78583ae522087699e50bef2c8cb2e864f1fa936cfc32f784ecd18eb1d170fd9ca85cd05a45e08113a03e77f35a62c1f3728a3f00a466f059aa53400630d6d0a"
 }
