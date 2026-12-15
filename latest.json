@@ -1,8 +1,8 @@
 {
-  "version": "2.23.0",
-  "publie_le": "2026-12-14",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.0/telios-2.23.0.tar.gz",
-  "sha256": "051eaf021340436ca3939e420cf306401b973621a57ad6a8148ad5310f8521c3",
-  "notes": "Effacez plusieurs smartphones en même temps, chacun avec son attestation signée, et diagnostiquez un téléphone d'un geste : sa fiche technique s'ouvre en grand, prête à exporter en PDF.",
-  "signature": "2bf691f2f1493d7c661909afdb8a5865c21c922a0bc9adffc3d28a8d452bfdffbb66d769fbdb8593bea96693fc7d8280190a5e68436888950bd50739acd30d0f"
+  "version": "2.23.1",
+  "publie_le": "2026-12-15",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.1/telios-2.23.1.tar.gz",
+  "sha256": "21bb6aadcde80a9fb074a80c931bdd7e0410e55c1c1773cca50da469491f4e09",
+  "notes": "Le Banc UAT affiche désormais le bilan réel après relance : dès que les tests relancés sont conformes, chaque téléphone et la campagne passent au vert à 100 %.",
+  "signature": "c337d2c5b849f85a6fad6528a3f15202d6229dc8a9e871d9ee7bb53e6028d99c1a1dba15f8b629799b05266119bc940f0fb2a97c808fbeeb8faf215fe8f7ac04"
 }
