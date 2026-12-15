@@ -1,8 +1,8 @@
 {
-  "version": "2.23.6",
+  "version": "2.23.7",
   "publie_le": "2026-12-15",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.6/telios-2.23.6.tar.gz",
-  "sha256": "accba3319e01dd6da98f04bac441e7e98c35c625f3b82f28fd8147a38ed164ef",
-  "notes": "Vos téléphones d’un seul regard : la préparation des tests affiche désormais jusqu’à six smartphones à la fois, chacun avec son état prêt ou à préparer.",
-  "signature": "53308ed7b0b4f360d6d0c7d2b498f7b0ec54ee3ae8f444c016d534f51fa6498ffe4fdfdfd3c38a192a2731b5873aa517843ad6880b79dd8b77b66f72241d5b06"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.7/telios-2.23.7.tar.gz",
+  "sha256": "678702d78c2f0165c539b3b9cf96034f1503f1573ece72f663f2bde54ad3503c",
+  "notes": "Nouveau : un guide d'utilisation illustré, pas à pas, pour TELIOS PC et TELIOS Kiosque, en français, anglais et espagnol — à ouvrir depuis Aide › À propos, ou à copier sur une clé USB.",
+  "signature": "810decb841fc38f21d0a72042d969391dd720f9de2ed26703b654c84c00a2da15ad2835663c5788b197929fce3fbc80fc1e16a12465e4260f35216a5472ec30e"
 }
