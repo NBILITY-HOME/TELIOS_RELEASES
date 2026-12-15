@@ -1,8 +1,8 @@
 {
-  "version": "2.23.2",
+  "version": "2.23.3",
   "publie_le": "2026-12-15",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.2/telios-2.23.2.tar.gz",
-  "sha256": "bcaad3cc7115a0990705da6e41e16874e397b760e8cddaf972973bdb62a1ff03",
-  "notes": "Le suivi des campagnes du Banc UAT gagne en lisibilité : la version d'Android de chaque téléphone s'affiche à droite, au-dessus du temps écoulé, et les noms de tests restent entiers.",
-  "signature": "aad2df5ad6f85013e111904d63777e6b992892e91fcd0b86d2df4666c9ea3f59f9d8d15f28573979d093b2bac7588f97af3f548da1fedbc385061d455aa8de0e"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.3/telios-2.23.3.tar.gz",
+  "sha256": "a36c49f684300747c2505928c43e767177110ae2e47fdd565b6ea783a161f248",
+  "notes": "Purge sécurisée reconnaît désormais chaque smartphone une seule fois, même branché en transfert de fichiers : une liste exacte, et aucun risque d'effacer deux fois le même appareil.",
+  "signature": "492c362c5df4a256234b541a450a29a77803166ef8b61be247a9c28ac7a749f34f0e428f102745848e30d283ee650294fedde40165023be8d75e2cafcf206c04"
 }
