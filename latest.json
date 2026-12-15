@@ -1,8 +1,8 @@
 {
-  "version": "2.23.3",
+  "version": "2.23.4",
   "publie_le": "2026-12-15",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.3/telios-2.23.3.tar.gz",
-  "sha256": "a36c49f684300747c2505928c43e767177110ae2e47fdd565b6ea783a161f248",
-  "notes": "Purge sécurisée reconnaît désormais chaque smartphone une seule fois, même branché en transfert de fichiers : une liste exacte, et aucun risque d'effacer deux fois le même appareil.",
-  "signature": "492c362c5df4a256234b541a450a29a77803166ef8b61be247a9c28ac7a749f34f0e428f102745848e30d283ee650294fedde40165023be8d75e2cafcf206c04"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.4/telios-2.23.4.tar.gz",
+  "sha256": "b14c1da48bf6849f661879605e57be1139fdf735ba2a06a1737cb0dfae7766d1",
+  "notes": "Compatibilité étendue : TELIOS couvre un large éventail de smartphones, et notre atelier vous accompagne pour vos appareils et applications spécifiques. Préparer et enregistrer vos tests devient aussi plus simple.",
+  "signature": "8d612f60b39271aa167e9306c4b70c78c47d62c04b3ce777f2d78924ebc47b54e66e27a69e214f06b6e5a3085c4742ca1f4feee56b64b5025836b6b189e65d05"
 }
