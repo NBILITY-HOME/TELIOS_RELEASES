@@ -1,8 +1,8 @@
 {
-  "version": "2.23.7",
+  "version": "2.23.8",
   "publie_le": "2026-12-15",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.7/telios-2.23.7.tar.gz",
-  "sha256": "678702d78c2f0165c539b3b9cf96034f1503f1573ece72f663f2bde54ad3503c",
-  "notes": "Nouveau : un guide d'utilisation illustré, pas à pas, pour TELIOS PC et TELIOS Kiosque, en français, anglais et espagnol — à ouvrir depuis Aide › À propos, ou à copier sur une clé USB.",
-  "signature": "810decb841fc38f21d0a72042d969391dd720f9de2ed26703b654c84c00a2da15ad2835663c5788b197929fce3fbc80fc1e16a12465e4260f35216a5472ec30e"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.8/telios-2.23.8.tar.gz",
+  "sha256": "4f841e296a208221719f43d75abc18d59428c72ffed6967407f26320e857d3ed",
+  "notes": "Plus lisible en thème clair : les commandes ADB, le code d'un export de scénarios et vos dossiers s'affichent nettement, et la console montre en entier le nom de chaque téléphone.",
+  "signature": "d9ff669730d19b7f664d3aec5c50557a0bcfab1e4791abc22d53c70f072ce5ea1764ec841723f40dcc75b9f8aa2fd5f60f9b779889170cac3bf84a2b45dd8500"
 }
