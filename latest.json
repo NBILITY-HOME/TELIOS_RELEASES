@@ -1,8 +1,8 @@
 {
-  "version": "2.23.4",
+  "version": "2.23.5",
   "publie_le": "2026-12-15",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.4/telios-2.23.4.tar.gz",
-  "sha256": "b14c1da48bf6849f661879605e57be1139fdf735ba2a06a1737cb0dfae7766d1",
-  "notes": "Compatibilité étendue : TELIOS couvre un large éventail de smartphones, et notre atelier vous accompagne pour vos appareils et applications spécifiques. Préparer et enregistrer vos tests devient aussi plus simple.",
-  "signature": "8d612f60b39271aa167e9306c4b70c78c47d62c04b3ce777f2d78924ebc47b54e66e27a69e214f06b6e5a3085c4742ca1f4feee56b64b5025836b6b189e65d05"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.5/telios-2.23.5.tar.gz",
+  "sha256": "127e52c33fcdafae39b653d86e427934bc20f03f89c2c3c89685f20b77f12823",
+  "notes": "Compatibilité étendue : TELIOS couvre un large éventail de smartphones, et notre atelier vous accompagne pour vos appareils et applications spécifiques. La préparation de vos tests s'affiche désormais d'un seul coup d'œil.",
+  "signature": "db60ac77aa4b4ad9163b1b9fd613a214680ed0b3653a058bb695f9c06a2823d89bb9a68cf68053426d17a362200d7ad48ccf21869b1044230915ad5dcdbdb906"
 }
