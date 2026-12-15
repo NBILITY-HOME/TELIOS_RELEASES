@@ -1,8 +1,8 @@
 {
-  "version": "2.23.1",
+  "version": "2.23.2",
   "publie_le": "2026-12-15",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.1/telios-2.23.1.tar.gz",
-  "sha256": "21bb6aadcde80a9fb074a80c931bdd7e0410e55c1c1773cca50da469491f4e09",
-  "notes": "Le Banc UAT affiche désormais le bilan réel après relance : dès que les tests relancés sont conformes, chaque téléphone et la campagne passent au vert à 100 %.",
-  "signature": "c337d2c5b849f85a6fad6528a3f15202d6229dc8a9e871d9ee7bb53e6028d99c1a1dba15f8b629799b05266119bc940f0fb2a97c808fbeeb8faf215fe8f7ac04"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.2/telios-2.23.2.tar.gz",
+  "sha256": "bcaad3cc7115a0990705da6e41e16874e397b760e8cddaf972973bdb62a1ff03",
+  "notes": "Le suivi des campagnes du Banc UAT gagne en lisibilité : la version d'Android de chaque téléphone s'affiche à droite, au-dessus du temps écoulé, et les noms de tests restent entiers.",
+  "signature": "aad2df5ad6f85013e111904d63777e6b992892e91fcd0b86d2df4666c9ea3f59f9d8d15f28573979d093b2bac7588f97af3f548da1fedbc385061d455aa8de0e"
 }
