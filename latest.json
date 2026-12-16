@@ -1,8 +1,8 @@
 {
-  "version": "2.23.8",
-  "publie_le": "2026-12-15",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.8/telios-2.23.8.tar.gz",
-  "sha256": "4f841e296a208221719f43d75abc18d59428c72ffed6967407f26320e857d3ed",
-  "notes": "Plus lisible en thème clair : les commandes ADB, le code d'un export de scénarios et vos dossiers s'affichent nettement, et la console montre en entier le nom de chaque téléphone.",
-  "signature": "d9ff669730d19b7f664d3aec5c50557a0bcfab1e4791abc22d53c70f072ce5ea1764ec841723f40dcc75b9f8aa2fd5f60f9b779889170cac3bf84a2b45dd8500"
+  "version": "2.23.9",
+  "publie_le": "2026-12-16",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.9/telios-2.23.9.tar.gz",
+  "sha256": "2a15478b9298a96486ff2285a892fe387e5dd29b2814f285066a69c9945ae3ba",
+  "notes": "Des mots plus clairs partout dans TELIOS : la clé de licence active votre poste, les tokens couvrent vos téléphones, et le serveur TELIOS signe vos attestations.",
+  "signature": "e0d97bed1aba76a9b3f9ff1144caae2c5d1299a6e89830fc895c1925c690c5b8de0e068eddb055246baa598788559069ee90fd6ff3ba36ad34543f54d4a85401"
 }
