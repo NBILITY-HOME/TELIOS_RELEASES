@@ -1,8 +1,8 @@
 {
-  "version": "2.23.9",
+  "version": "2.23.10",
   "publie_le": "2026-12-16",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.9/telios-2.23.9.tar.gz",
-  "sha256": "2a15478b9298a96486ff2285a892fe387e5dd29b2814f285066a69c9945ae3ba",
-  "notes": "Des mots plus clairs partout dans TELIOS : la clé de licence active votre poste, les tokens couvrent vos téléphones, et le serveur TELIOS signe vos attestations.",
-  "signature": "e0d97bed1aba76a9b3f9ff1144caae2c5d1299a6e89830fc895c1925c690c5b8de0e068eddb055246baa598788559069ee90fd6ff3ba36ad34543f54d4a85401"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.10/telios-2.23.10.tar.gz",
+  "sha256": "b43d217f745119aab4c2f59ee952caf5f427b4f07ed4db06178cc57971405439",
+  "notes": "Vos scénarios UAT se rejouent encore plus fidèlement sur les smartphones Samsung : glisser-déposer fiable et touchers rapides toujours enregistrés.",
+  "signature": "a2258a9d64650d1e56fca0e81c1a3b04bfef416ccf64b3fc20261c745515c143ef31668a20ded0d9ee783b66ce1303db1184babc70ecd867b50fa1b2c8309f05"
 }
