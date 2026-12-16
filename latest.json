@@ -1,8 +1,8 @@
 {
-  "version": "2.23.11",
-  "publie_le": "2026-12-16",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.11/telios-2.23.11.tar.gz",
-  "sha256": "789fa423438c850a166ccd90cee15eed36e6e4cc73ae605d13dd3a70420b7af8",
-  "notes": "Présentation UAT devient un vrai poste de pilotage : l'état de chaque téléphone d'un coup d'œil, et « Tout cocher » prépare toute votre flotte en un geste pour vos tests d'acceptation.",
-  "signature": "aad19778bd441d2bf65bdfee77f8dd297344f198443b0c0c519093b1e2007fc047b962cc0c06ed287234afee3c61a13f1d4b003c189e98faf89666bf466ddd00"
+  "version": "2.23.12",
+  "publie_le": "2026-12-17",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.12/telios-2.23.12.tar.gz",
+  "sha256": "b793f5fc05c1fe8046b5324d0bbf668f1772fbd20a6dd3755362309540589839",
+  "notes": "Présentation UAT occupe tout l'écran : un cockpit plus lisible, la compatibilité détaillée et l'heure de la dernière lecture. Un appareil ou une application hors norme ? Demandez en un clic une étude dédiée à l'atelier NBILITY.",
+  "signature": "937f96387d3a823a991ad4d966c56f512d6550bbf846e166db8d0b7dcc6bfa89f8460171bb4b9a5718318064dc3581c629f1302373c4508476f862de478e2e08"
 }
