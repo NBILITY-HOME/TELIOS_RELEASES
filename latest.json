@@ -1,8 +1,8 @@
 {
-  "version": "2.23.10",
+  "version": "2.23.11",
   "publie_le": "2026-12-16",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.10/telios-2.23.10.tar.gz",
-  "sha256": "b43d217f745119aab4c2f59ee952caf5f427b4f07ed4db06178cc57971405439",
-  "notes": "Vos scénarios UAT se rejouent encore plus fidèlement sur les smartphones Samsung : glisser-déposer fiable et touchers rapides toujours enregistrés.",
-  "signature": "a2258a9d64650d1e56fca0e81c1a3b04bfef416ccf64b3fc20261c745515c143ef31668a20ded0d9ee783b66ce1303db1184babc70ecd867b50fa1b2c8309f05"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.11/telios-2.23.11.tar.gz",
+  "sha256": "789fa423438c850a166ccd90cee15eed36e6e4cc73ae605d13dd3a70420b7af8",
+  "notes": "Présentation UAT devient un vrai poste de pilotage : l'état de chaque téléphone d'un coup d'œil, et « Tout cocher » prépare toute votre flotte en un geste pour vos tests d'acceptation.",
+  "signature": "aad19778bd441d2bf65bdfee77f8dd297344f198443b0c0c519093b1e2007fc047b962cc0c06ed287234afee3c61a13f1d4b003c189e98faf89666bf466ddd00"
 }
