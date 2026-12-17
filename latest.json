@@ -1,8 +1,8 @@
 {
-  "version": "2.23.15",
+  "version": "2.23.16",
   "publie_le": "2026-12-17",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.15/telios-2.23.15.tar.gz",
-  "sha256": "9378992fb83074d11ce9c3ce56352dba77171d82eeb9db429052dc1e88d0fc58",
-  "notes": "La colonne Compatibilité étendue se lit d’un coup d’œil : votre appareil part en colis vers l’atelier NBILITY, et un bouton clair vous permet de demander une étude dédiée.",
-  "signature": "61e6f84ecae38076eecb0910467384b6bc766358492a46dd973af7a0124847124aaeb531c67a7b1353996c17fc2821e5e136abbbdf1767bd3eef2d6f87f12f09"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.16/telios-2.23.16.tar.gz",
+  "sha256": "43c01614c526bb4eaa2b815c5cc22ea8fce8992146df7f927bfa7524949fcf94",
+  "notes": "Pendant l’enregistrement d’un scénario, l’écran du téléphone s’affiche dans une fenêtre que vous déplacez librement, et TELIOS compte vos gestes enregistrés au lieu d’un chronomètre.",
+  "signature": "ad74e5f433913c79cfdd3aab74a6357989ad9039b8f6012f665445f83e808e4852e6862b22aedeb50eb5cc36c00f1be8c04327c7b005124ad559246ec83d0408"
 }
