@@ -1,8 +1,8 @@
 {
-  "version": "2.23.12",
+  "version": "2.23.13",
   "publie_le": "2026-12-17",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.12/telios-2.23.12.tar.gz",
-  "sha256": "b793f5fc05c1fe8046b5324d0bbf668f1772fbd20a6dd3755362309540589839",
-  "notes": "Présentation UAT occupe tout l'écran : un cockpit plus lisible, la compatibilité détaillée et l'heure de la dernière lecture. Un appareil ou une application hors norme ? Demandez en un clic une étude dédiée à l'atelier NBILITY.",
-  "signature": "937f96387d3a823a991ad4d966c56f512d6550bbf846e166db8d0b7dcc6bfa89f8460171bb4b9a5718318064dc3581c629f1302373c4508476f862de478e2e08"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.13/telios-2.23.13.tar.gz",
+  "sha256": "7637c9fb380bdf84333960506f581ba6ebe821022dc021a778329e9f2154ed35",
+  "notes": "Enregistrement UAT : tous vos téléphones connectés d'un seul coup d'œil, la colonne Appareil en affiche désormais autant que votre écran le permet.",
+  "signature": "491188135836f3bd37256c55d6d27b6206c6143b809744f9ab32fcc6c711e4c8a897aefead2c31118fb4d39c820ca4f4406ec97ca825a8ba2cb7392db5651b02"
 }
