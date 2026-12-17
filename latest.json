@@ -1,8 +1,8 @@
 {
-  "version": "2.23.16",
+  "version": "2.23.17",
   "publie_le": "2026-12-17",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.16/telios-2.23.16.tar.gz",
-  "sha256": "43c01614c526bb4eaa2b815c5cc22ea8fce8992146df7f927bfa7524949fcf94",
-  "notes": "Pendant l’enregistrement d’un scénario, l’écran du téléphone s’affiche dans une fenêtre que vous déplacez librement, et TELIOS compte vos gestes enregistrés au lieu d’un chronomètre.",
-  "signature": "ad74e5f433913c79cfdd3aab74a6357989ad9039b8f6012f665445f83e808e4852e6862b22aedeb50eb5cc36c00f1be8c04327c7b005124ad559246ec83d0408"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.17/telios-2.23.17.tar.gz",
+  "sha256": "3d0682656091737613d6559ad4168ca0e4a3e171dc9b89abcb7f9499af930580",
+  "notes": "Pendant l’enregistrement d’un scénario, le compteur affiche exactement vos gestes captés, et sur PC TELIOS installe en un clic la version récente de scrcpy pour voir l’écran des téléphones Android 15 et 16.",
+  "signature": "d8dd9871625edb3528fa09e2a7703ba11a9583ba013806210132cfe2cf0bce64e91b5c8597dbd0ea40839d3a34938cefeebaa74314130df7559feeafd0a7ca05"
 }
