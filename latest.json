@@ -1,8 +1,8 @@
 {
-  "version": "2.23.14",
+  "version": "2.23.15",
   "publie_le": "2026-12-17",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.14/telios-2.23.14.tar.gz",
-  "sha256": "6e9c10ffa7e4cdde5814e5d0e986ea2247eed12a8e1092555d12add6ea499c16",
-  "notes": "Sur la console, chaque page tient désormais tout entière dans l'écran, même avec tous les détails de vos téléphones affichés.",
-  "signature": "401fd7be077955da22cdef458040faad920301f8aa6d11345f9c1c01a70db49eb371c4ed054f151ca08b156fe18611f24459901687dd51995a6fe6f3d8e3190b"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.15/telios-2.23.15.tar.gz",
+  "sha256": "9378992fb83074d11ce9c3ce56352dba77171d82eeb9db429052dc1e88d0fc58",
+  "notes": "La colonne Compatibilité étendue se lit d’un coup d’œil : votre appareil part en colis vers l’atelier NBILITY, et un bouton clair vous permet de demander une étude dédiée.",
+  "signature": "61e6f84ecae38076eecb0910467384b6bc766358492a46dd973af7a0124847124aaeb531c67a7b1353996c17fc2821e5e136abbbdf1767bd3eef2d6f87f12f09"
 }
