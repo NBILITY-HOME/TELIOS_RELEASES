@@ -1,8 +1,8 @@
 {
-  "version": "2.23.13",
+  "version": "2.23.14",
   "publie_le": "2026-12-17",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.13/telios-2.23.13.tar.gz",
-  "sha256": "7637c9fb380bdf84333960506f581ba6ebe821022dc021a778329e9f2154ed35",
-  "notes": "Enregistrement UAT : tous vos téléphones connectés d'un seul coup d'œil, la colonne Appareil en affiche désormais autant que votre écran le permet.",
-  "signature": "491188135836f3bd37256c55d6d27b6206c6143b809744f9ab32fcc6c711e4c8a897aefead2c31118fb4d39c820ca4f4406ec97ca825a8ba2cb7392db5651b02"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.14/telios-2.23.14.tar.gz",
+  "sha256": "6e9c10ffa7e4cdde5814e5d0e986ea2247eed12a8e1092555d12add6ea499c16",
+  "notes": "Sur la console, chaque page tient désormais tout entière dans l'écran, même avec tous les détails de vos téléphones affichés.",
+  "signature": "401fd7be077955da22cdef458040faad920301f8aa6d11345f9c1c01a70db49eb371c4ed054f151ca08b156fe18611f24459901687dd51995a6fe6f3d8e3190b"
 }
