@@ -1,8 +1,8 @@
 {
-  "version": "2.23.18",
-  "publie_le": "2026-12-17",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.18/telios-2.23.18.tar.gz",
-  "sha256": "9f890ff126420d39728d8640965327c01f76b74437e15c3c1a0413b6203b60db",
-  "notes": "Voir l’écran d’un téléphone reste fluide et léger même pendant de longues séances, et TELIOS reste disponible en toutes circonstances sur la console.",
-  "signature": "442c0f9a28baed3545dd4e60f48700c19badd7904b37277192980c4c18fa3d15ccfde27b0c147b2dcc7b6c48cefe038e351a0ce0cbf5fd9eb97f4efd49b5350d"
+  "version": "2.23.19",
+  "publie_le": "2026-12-18",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.19/telios-2.23.19.tar.gz",
+  "sha256": "1e96071ced72bfece12b25f24fc6f92060a0304e84b16ccf02856609dce0fc76",
+  "notes": "Les guides d’utilisation PC et kiosque montrent désormais la nouvelle Validation UAT : plusieurs téléphones préparés d’un coup, étude dédiée par l’atelier et écran du téléphone suivi pendant l’enregistrement.",
+  "signature": "6f91454b99febe0b7b09aa20eb99d1ee9b49f775778de61a0f5dd292937164e7fca7e4c1e0f4e7f9a6ef4e26fda0978f9ab0537045922f09c46692b7cb6ac00f"
 }
