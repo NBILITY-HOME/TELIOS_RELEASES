@@ -1,8 +1,8 @@
 {
-  "version": "2.23.19",
+  "version": "2.23.20",
   "publie_le": "2026-12-18",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.19/telios-2.23.19.tar.gz",
-  "sha256": "1e96071ced72bfece12b25f24fc6f92060a0304e84b16ccf02856609dce0fc76",
-  "notes": "Les guides d’utilisation PC et kiosque montrent désormais la nouvelle Validation UAT : plusieurs téléphones préparés d’un coup, étude dédiée par l’atelier et écran du téléphone suivi pendant l’enregistrement.",
-  "signature": "6f91454b99febe0b7b09aa20eb99d1ee9b49f775778de61a0f5dd292937164e7fca7e4c1e0f4e7f9a6ef4e26fda0978f9ab0537045922f09c46692b7cb6ac00f"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.20/telios-2.23.20.tar.gz",
+  "sha256": "61bc847b977d6660945b5465c3c420f68db8bdb42ab3bd0faef4a522b71956d4",
+  "notes": "Votre console se protège seule : au repos, une veille élégante préserve l'écran, et un simple toucher vous ramène exactement où vous en étiez.",
+  "signature": "aa2013c8ca58a96cb22eef22479980592cf0862f1f19f17139989ae7e473cc111907744761afccea99095b754a3dace7660c3d16becb122599208276872f5e08"
 }
