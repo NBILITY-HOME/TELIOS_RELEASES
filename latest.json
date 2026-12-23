@@ -1,8 +1,8 @@
 {
-  "version": "2.23.20",
-  "publie_le": "2026-12-18",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.23.20/telios-2.23.20.tar.gz",
-  "sha256": "61bc847b977d6660945b5465c3c420f68db8bdb42ab3bd0faef4a522b71956d4",
-  "notes": "Votre console se protège seule : au repos, une veille élégante préserve l'écran, et un simple toucher vous ramène exactement où vous en étiez.",
-  "signature": "aa2013c8ca58a96cb22eef22479980592cf0862f1f19f17139989ae7e473cc111907744761afccea99095b754a3dace7660c3d16becb122599208276872f5e08"
+  "version": "2.24.0",
+  "publie_le": "2026-12-23",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.24.0/telios-2.24.0.tar.gz",
+  "sha256": "3b33bb11b7bd7cb2275b09b4f77210127f23b123e56cc1fd2050942017a4f7a4",
+  "notes": "Sur la console, tout ce qui concerne la clé USB tient dans un seul onglet : huit étapes numérotées, un bilan de votre clé en un coup d'œil, et la sauvegarde complète du Coffre-fort en un seul geste.",
+  "signature": "69895db73af256a8aa35bfa84b01708d490ab7feb4a0162b5cecb3cb02ee73b622afb5cf1719f9b0ebe00b891a1afb38fd1439544a659bc0cfaa5043b4e79a03"
 }
