@@ -1,8 +1,8 @@
 {
-  "version": "2.24.0",
+  "version": "2.25.0",
   "publie_le": "2026-12-23",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.24.0/telios-2.24.0.tar.gz",
-  "sha256": "3b33bb11b7bd7cb2275b09b4f77210127f23b123e56cc1fd2050942017a4f7a4",
-  "notes": "Sur la console, tout ce qui concerne la clé USB tient dans un seul onglet : huit étapes numérotées, un bilan de votre clé en un coup d'œil, et la sauvegarde complète du Coffre-fort en un seul geste.",
-  "signature": "69895db73af256a8aa35bfa84b01708d490ab7feb4a0162b5cecb3cb02ee73b622afb5cf1719f9b0ebe00b891a1afb38fd1439544a659bc0cfaa5043b4e79a03"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.25.0/telios-2.25.0.tar.gz",
+  "sha256": "a8db4abe03a7c2ed6b7704975d112e5c782001cd3b7c26ff33ff472e68baca46",
+  "notes": "Clé USB sur la console : suivez chaque copie en direct, retrouvez vos fichiers d'un coup d'œil et gardez un journal prêt à remettre en PDF. Un rappel vous prévient quand la sauvegarde du Coffre-fort date.",
+  "signature": "c6116567546098218d751665eff0a168362b7c35f0896c09d05fbd325fa2b8aafe3f207878f77cba14abf8138da1b6fe5269abf2aec42221cc01a9b189864702"
 }
