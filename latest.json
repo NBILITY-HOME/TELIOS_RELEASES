@@ -1,8 +1,8 @@
 {
-  "version": "2.25.0",
+  "version": "2.25.1",
   "publie_le": "2026-12-23",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.25.0/telios-2.25.0.tar.gz",
-  "sha256": "a8db4abe03a7c2ed6b7704975d112e5c782001cd3b7c26ff33ff472e68baca46",
-  "notes": "Clé USB sur la console : suivez chaque copie en direct, retrouvez vos fichiers d'un coup d'œil et gardez un journal prêt à remettre en PDF. Un rappel vous prévient quand la sauvegarde du Coffre-fort date.",
-  "signature": "c6116567546098218d751665eff0a168362b7c35f0896c09d05fbd325fa2b8aafe3f207878f77cba14abf8138da1b6fe5269abf2aec42221cc01a9b189864702"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.25.1/telios-2.25.1.tar.gz",
+  "sha256": "8b4fbfd73bdddf52d1843e45988ad1a5d0c0974d1e1aa0a217a614838abf7e2a",
+  "notes": "TELIOS vous parle jusqu'au bout dans votre langue : chaque message d'aide ou d'alerte s'affiche désormais en français, en anglais ou en espagnol. Vos attestations restent en français.",
+  "signature": "be4c274735a3ee000abc7e959e5434fb611af68a121e1f22661d815ab10333723b18dc2fb3a328be0fafc62769902e0a35414b72be9300a03746327b461b6f07"
 }
