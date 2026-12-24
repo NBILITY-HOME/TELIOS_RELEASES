@@ -1,8 +1,8 @@
 {
-  "version": "2.26.0",
+  "version": "2.26.1",
   "publie_le": "2026-12-24",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.26.0/telios-2.26.0.tar.gz",
-  "sha256": "3d0c3381827b62d293f38cdd829e318136ce76095beab55a34369c73631a173a",
-  "notes": "Console : l'export vers la clé USB emporte désormais aussi vos fiches de customisation. Toutes vos preuves partent ensemble, relues et comparées à l'original.",
-  "signature": "c68a1022a713e41e37a6804444868128e90d0a1123f9c8581204e7911e2b2715ae7c3714529241349417808d48a58d1e5683f592ba06f7000f4746e348ee5c01"
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.26.1/telios-2.26.1.tar.gz",
+  "sha256": "043cbab06511df50af786205ecc6b55c6d738d61acf3dd1ceb992e37e2f0bb17",
+  "notes": "Vos attestations en PDF se rouvrent d'un clic depuis l'onglet Rapports, toujours identiques à l'exemplaire remis à votre client.",
+  "signature": "b46bcab39ccb5a9391b5caeaf56f6886231cef700677239c887410e257ddc823ad47a1083130ae70f1ef77a6633b97ec4c03fceac2049aac128ae89fc0233d09"
 }
