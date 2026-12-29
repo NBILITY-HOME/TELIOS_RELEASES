@@ -1,8 +1,8 @@
 {
-  "version": "2.26.3",
-  "publie_le": "2026-12-28",
-  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.26.3/telios-2.26.3.tar.gz",
-  "sha256": "6a5dfedd30f705546605d2ea73d097cf4c53109764d3679c89eda0b1eee30ca7",
-  "notes": "Vos attestations d'effacement gagnent un cadre prêt à signer et un bilan plus lisible : un document complet à remettre, en un coup d'œil.",
-  "signature": "fdd1e27d77b858d636d90a8f723a360431fd3b8f3afcebbe3654f8a3af5ab4e2b5a1fd6892337518e9a3f095b9399cc975fd2a75b0fa58a1eaf81b4f6e75250c"
+  "version": "2.26.4",
+  "publie_le": "2026-12-29",
+  "archive": "https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/download/v2.26.4/telios-2.26.4.tar.gz",
+  "sha256": "cbe892b42fbee5669462ae67fa7488318cbba195e79402a7e90c6cd6a60cfc0b",
+  "notes": "Des textes plus clairs partout : TELIOS dit exactement ce qu'il constate et ce que vous déclarez, jusque dans l'autorisation d'intervention et les guides d'utilisation.",
+  "signature": "29c1bb80554abcadbb55bcdcd7d32bf391b2a5c1d2d11e5ce18c4fb7cddbd05420a9ff257f3e7fad874e3b784ef27747296295ff41fb262796397bada1511309"
 }

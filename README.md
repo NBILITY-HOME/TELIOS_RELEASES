@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="images/banniere-2.26.3.svg" width="100%" alt="TELIOS 2.26.3 — Une ligne, et le poste est prêt. Compatible Linux Mint 21+ et Ubuntu 22.04+.">
+  <img src="images/banniere-2.26.4.svg" width="100%" alt="TELIOS 2.26.4 — Une ligne, et le poste est prêt. Compatible Linux Mint 21+ et Ubuntu 22.04+.">
 </p>
 
 # TELIOS — sécuriser un parc mobile, et pouvoir le prouver
 
-**Dernière version : TELIOS 2.26.3, publiée le 28/12/2026** — signature TELIOS vérifiée ·
-[notes de version](https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/tag/v2.26.3)
+**Dernière version : TELIOS 2.26.4, publiée le 29/12/2026** — signature TELIOS vérifiée ·
+[notes de version](https://github.com/NBILITY-HOME/TELIOS_RELEASES/releases/tag/v2.26.4)
 
 TELIOS est l'outil de NBILITY pour auditer, préparer et assainir des
 smartphones Android depuis un poste Linux Mint ou Ubuntu. Il s'adresse aux
@@ -14,8 +14,9 @@ flotte de téléphones et doivent **démontrer** ce qui a été fait sur chacun.
 
 ## Trois engagements, tenus par conception
 
-- **Rien ne quitte le poste.** Toute analyse est locale ; aucune donnée d'un
-  téléphone n'est transmise à un service tiers.
+- **Le contenu des téléphones reste sur le poste.** Pour signer un résultat,
+  TELIOS transmet un résumé technique et des empreintes, jamais les messages,
+  photos ou contacts.
 - **Chaque opération laisse une trace.** Audits, fiches de préparation,
   rapports de recette et attestations d'effacement sont datés, scellés par une
   empreinte SHA-256 et remis au client en PDF.
@@ -29,7 +30,7 @@ flotte de téléphones et doivent **démontrer** ce qui a été fait sur chacun.
 | **Analyse App** | Inventorier les applications d'un téléphone et mesurer leur caractère intrusif — permissions sensibles, pisteurs publicitaires, score de risque et filtres par niveau — puis révoquer, désactiver, désinstaller et exporter un audit signé. Analyse aussi un fichier APK seul, avant installation. Les blacklists de chaque client s'y tiennent, versionnées, et partent vers **Workspace ONE UEM** ou **Microsoft Intune**. |
 | **Flotte** | Préparer plusieurs téléphones en série : inventaire mémorisé, blacklists et scénarios enchaînés sur tout un lot — simulés, appliqués, puis relus sur chaque appareil —, fiches de préparation. |
 | **Validation (UAT)** | Enregistrer une fois à la main la configuration d'une application ou d'un réglage Android, chiffrée sur le poste, puis la rejouer en direct — seule ou en chaîne : chaque étape est jugée sur une relecture de l'écran, et un rapport de recette signé est produit. |
-| **Purge sécurisée** | Diagnostiquer le chiffrement, recouvrir l'espace libre pour rendre irrécupérables les fichiers supprimés, et délivrer une attestation horodatée et scellée. Effacement cryptographique et TRIM, jamais de passes multiples inopérantes sur mémoire flash. |
+| **Purge sécurisée** | Diagnostiquer le chiffrement, recouvrir l'espace libre, guider la réinitialisation d'usine, et délivrer une attestation horodatée et scellée. Effacement cryptographique et TRIM, jamais de passes multiples inopérantes sur mémoire flash. |
 | **Réglages** | Vérifier à chaque démarrage les outils requis ; clé de licence, thème et langue. Interface en français, anglais et espagnol ; mises à jour signées. |
 
 Avant toute intervention sur un téléphone déjà attribué, TELIOS rappelle
@@ -46,7 +47,7 @@ wget -O install.sh https://raw.githubusercontent.com/NBILITY-HOME/TELIOS_RELEASE
 ```
 
 <p align="center">
-  <img src="images/six-etapes.svg?v=2.26.3" width="100%" alt="Les six étapes : préparer le poste, lancer l'installation, laisser faire l'installateur, activer le poste, compléter les outils, rester à jour.">
+  <img src="images/six-etapes.svg?v=2.26.4" width="100%" alt="Les six étapes : préparer le poste, lancer l'installation, laisser faire l'installateur, activer le poste, compléter les outils, rester à jour.">
 </p>
 
 <details>
@@ -93,11 +94,11 @@ publiée, à partir du manifeste signé.
 
 ## Un aperçu
 
-![Bienvenue](images/bienvenue.png?v=2.26.3)
+![Bienvenue](images/bienvenue.png?v=2.26.4)
 
-![Aperçu de la flotte](images/flotte-apercu.png?v=2.26.3)
+![Aperçu de la flotte](images/flotte-apercu.png?v=2.26.4)
 
-![Analyse d'un téléphone](images/analyse.png?v=2.26.3)
+![Analyse d'un téléphone](images/analyse.png?v=2.26.4)
 
 ## Contact
 
